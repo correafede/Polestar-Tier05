@@ -77,6 +77,12 @@ def translate(key, names, catalog, normalized):
         return None, "token multiplicity differs"
     if key.count("\n") != draft.count("\n"):
         return None, "line break count differs"
+    # Translate common un-tokenized game terms while keeping custom item names searchable.
+    for english_name, spanish_name in sorted(ALIASES.items(), key=lambda p: -len(p[0])):
+        if english_name == spanish_name:
+            continue
+        pattern = re.compile(r'(?<!\w)' + re.escape(english_name) + r'(?!\w)', re.IGNORECASE)
+        draft = pattern.sub(lambda _: spanish_name, draft)
     return draft, None
 
 def fill(path, catalog, normalized):
