@@ -9,6 +9,9 @@ name: Publish to Polestar
 on:
   push:
     tags: ['v*']
+    branches: [main]
+    paths:
+      - '.github/release-requests/v1.0.3.md'
 
 permissions:
   contents: read
@@ -28,6 +31,8 @@ env:
 jobs:
   localization:
     uses: ./.github/workflows/spanish.yml
+    with:
+      strict: true
     permissions:
       contents: read
   publish:
@@ -39,10 +44,18 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Read the release notes from the tag
+      - name: Select release version and notes
         run: |
-          git fetch --no-tags --depth=1 origin "+refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"
-          git for-each-ref --format='%(if:equals=tag)%(objecttype)%(then)%(contents:subject)%0a%0a%(contents:body)%(end)' "refs/tags/$GITHUB_REF_NAME" | head -c 5000 > "$RUNNER_TEMP/notes.txt"
+          version=$(jq -er .version pack.json)
+          if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
+            [[ "$GITHUB_REF_NAME" == "v$version" ]]
+            git fetch --no-tags --depth=1 origin "+refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"
+            git for-each-ref --format='%(if:equals=tag)%(objecttype)%(then)%(contents:subject)%0a%0a%(contents:body)%(end)' "refs/tags/$GITHUB_REF_NAME" | head -c 5000 > "$RUNNER_TEMP/notes.txt"
+          else
+            [[ "$GITHUB_REF_NAME" == "main" && "$version" == "1.0.3" ]]
+            cp .github/release-requests/v1.0.3.md "$RUNNER_TEMP/notes.txt"
+          fi
+          echo "RELEASE_VERSION=$version" >> "$GITHUB_ENV"
 
       - name: Download validated Spanish locale files
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
@@ -65,7 +78,7 @@ jobs:
           curl --fail-with-body --silent --show-error \
             -H "Authorization: Bearer $POLESTAR_TOKEN" \
             -F "files=@$RUNNER_TEMP/guide.zip" \
-            -F "version=${GITHUB_REF_NAME#v}" \
+            -F "version=${RELEASE_VERSION}" \
             -F "changelog=<$RUNNER_TEMP/notes.txt" \
             "$POLESTAR_URL"
           echo
@@ -75,11 +88,31 @@ jobs:
           POLESTAR_TOKEN: ${{ secrets.POLESTAR_TOKEN }}
         run: |
           for i in $(seq 60); do
-            build=$(curl --fail-with-body --silent --show-error --retry 6 --retry-delay 10 -H "Authorization: Bearer $POLESTAR_TOKEN" "$POLESTAR_URL/${GITHUB_REF_NAME#v}")
+            build=$(curl --fail-with-body --silent --show-error --retry 6 --retry-delay 10 -H "Authorization: Bearer $POLESTAR_TOKEN" "$POLESTAR_URL/${RELEASE_VERSION}")
             case "$(jq -r .status <<<"$build")" in
               ready) echo "Built. It is published once its malware scan is clean (and a moderator has reviewed a first version)."; exit 0 ;;
               failed) jq . <<<"$build"; exit 1 ;;
             esac
             sleep 10
           done
-          echo "::notice::Still building after 10 minutes: see the guide's Versions tab in the studio."
+          echo "::error::Build not confirmed ready; see the guide's Versions tab in the studio."
+          exit 1
+
+  github-release:
+    if: github.ref_type == 'branch'
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Create GitHub release after successful Polestar build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$GITHUB_REF_NAME" == "main" && "$(jq -er .version pack.json)" == "1.0.3" ]]
+          gh release create v1.0.3 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Tier 0.5 — v1.0.3" --notes-file .github/release-requests/v1.0.3.md

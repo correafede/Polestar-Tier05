@@ -2,6 +2,10 @@ name: Prepare Spanish locales
 
 on:
   workflow_call:
+    inputs:
+      strict:
+        type: boolean
+        default: true
   workflow_dispatch:
   push:
     branches: [main]
@@ -56,9 +60,11 @@ jobs:
           rust/target/quick/forge i18n guides sync esMX esES --root . \
             --data data/forever --pack "$GITHUB_WORKSPACE/pack"
       - name: Apply Spanish catalog and check token coverage
+        env:
+          STRICT: ${{ inputs.strict }}
         run: |
           args=()
-          if [[ "$GITHUB_REF_TYPE" != "tag" ]]; then args+=(--allow-incomplete); fi
+          if [[ "$GITHUB_REF_TYPE" != "tag" && "$STRICT" != "true" ]]; then args+=(--allow-incomplete); fi
           python3 pack/scripts/fill_locales.py --pack "$GITHUB_WORKSPACE/pack" \
             --report "$RUNNER_TEMP/spanish-report.json" "${args[@]}"
       - name: Validate native locale files with Forge

@@ -205,5 +205,17 @@
   "Brilliant Sword of Zealotry": "Espada brillante de fanatismo",
   "Soul Ashes of the Banished": "Cenizas de alma del desterrado",
   "Bloodkelp": "Alga de sangre",
-  "Blackrock Bracer": "Brazal de Roca Negra"
+  "Blackrock Bracer": "Brazal de Roca Negra",
+  "Return to your faction quest giver with the {item:22115}. Keep it for {npc:16016} and {npc:16033}.": "Regresa con el PNJ de tu facción con el {item:22115}. Consérvalo para {npc:16016} y {npc:16033}.",
+  "At the main (Living) {area:2279} entrance in {zone:1423}, use the {item:22115} to see {npc:16016}.": "En la entrada principal (lado de los vivos) de {area:2279}, en {zone:1423}, usa el {item:22115} para ver a {npc:16016}.",
+  "Form a 5-player group and enter Stratholme Undead via the service entrance. The 45-minute event starts at the gate, not when accepting the quest. Defeat {npc:10440} in time to rescue {npc:16031}; speak to her before leaving.": "Forma un grupo de 5 jugadores y entra en Stratholme por el lado de los no-muertos, mediante la entrada de servicio. El evento de 45 minutos empieza en la puerta, no al aceptar la misión. Derrota a {npc:10440} a tiempo para rescatar a {npc:16031}; habla con ella antes de salir.",
+  "Accept from rescued {npc:16031} and return to {npc:16016} outside the main entrance. Use the Ghost Revealer.": "Acepta la misión de {npc:16031} tras rescatarla y vuelve con {npc:16016} fuera de la entrada principal. Usa el revelador de fantasmas.",
+  "Buy or craft 3 Dark Iron Bars, 20 {item:12810}, 3 {item:14342} and 4 Cured Rugged Hides. Bring them to {npc:16016}.": "Compra o fabrica 3 barras de hierro negro, 20 {item:12810}, 3 {item:14342} y 4 cueros bastos curados. Llévaselos a {npc:16016}.",
+  "Loot 25 {item:21982} from ogres inside Dire Maul North or {area:1583}. Return to {npc:16032} in the library.": "Recoge 25 {item:21982} de los ogros dentro de La Masacre Norte o {area:1583}. Regresa con {npc:16032} en la biblioteca.",
+  "Waypoint is the {area:2577} approach; farm ogres inside Dire Maul North or {area:1583}, then return to {npc:16032}.": "El marcador señala el acceso a {area:2577}; elimina ogros dentro de La Masacre Norte o {area:1583} y vuelve con {npc:16032}.",
+  "Take the {item:21986} into {area:1584} with a 5-player group. Place it in the Ring of Law when {npc:10096} sentences the group. Kill {npc:16059} and his team; loot the {item:22047}. Return to {npc:16016}.": "Lleva el {item:21986} a {area:1584} con un grupo de 5 jugadores. Colócalo en el Círculo de la Ley cuando {npc:10096} dicte sentencia al grupo. Elimina a {npc:16059} y a su equipo; recoge el {item:22047}. Regresa con {npc:16016}.",
+  "{quest:8996} - {npc:16080} - LBRS": "{quest:8996} - {npc:16080} - LBRS",
+  "{quest:8996} - {npc:16097} - Dire Maul East": "{quest:8996} - {npc:16097} - La Masacre Este",
+  "{quest:8996} - {npc:16101} and {npc:16102} - Stratholme Living": "{quest:8996} - {npc:16101} y {npc:16102} - Stratholme (vivos)",
+  "{quest:8977} in {zone:1455} (Alliance) or {npc:16012} in {zone:1454} (Horde).": "{quest:8977} en {zone:1455} (Alianza) o regresa con {npc:16012} en {zone:1454} (Horda)."
 }
