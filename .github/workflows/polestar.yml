@@ -26,7 +26,12 @@ env:
   GUIDE_DIR: .
 
 jobs:
+  localization:
+    uses: ./.github/workflows/spanish.yml
+    permissions:
+      contents: read
   publish:
+    needs: localization
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -39,11 +44,17 @@ jobs:
           git fetch --no-tags --depth=1 origin "+refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"
           git for-each-ref --format='%(if:equals=tag)%(objecttype)%(then)%(contents:subject)%0a%0a%(contents:body)%(end)' "refs/tags/$GITHUB_REF_NAME" | head -c 5000 > "$RUNNER_TEMP/notes.txt"
 
+      - name: Download validated Spanish locale files
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: spanish-locales
+          path: locales
+
       - name: Zip the guide folder
         working-directory: ${{ env.GUIDE_DIR }}
         run: |
           zip -q -r -D "$RUNNER_TEMP/guide.zip" . \
-            -i 'pack.json' 'legs.json' 'retired.json' 'LICENSE*' 'README*' '*.guide' '*.tga' '*.blp' \
+            -i 'pack.json' 'legs.json' 'retired.json' 'LICENSE*' 'README*' '*.guide' '*.tga' '*.blp' 'locales/esMX/*.lua' 'locales/esES/*.lua' 'locales/esMX/guides/*.lua' 'locales/esES/guides/*.lua' \
             -x 'dist/*' 'drafts/*' 'node_modules/*' '.*' '*/.*'
           unzip -l "$RUNNER_TEMP/guide.zip"
 

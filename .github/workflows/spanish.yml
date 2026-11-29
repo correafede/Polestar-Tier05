@@ -1,0 +1,83 @@
+name: Prepare Spanish locales
+
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'guides/**'
+      - 'translations/**'
+      - 'scripts/fill_locales.py'
+      - 'pack.json'
+      - '.github/workflows/spanish.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build-locales:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: pack
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: fitzforge/polestar
+          ref: efccd3c027327537746819a6e60ec689ca2e6a71 # v0.4.3.1
+          path: polestar-tools
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec
+        with:
+          toolchain: stable
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
+        with:
+          workspaces: polestar-tools/rust
+          shared-key: spanish-forge-0431
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444
+        with:
+          node-version: 24
+      - name: Install Lua
+        run: sudo apt-get update -q && sudo apt-get install -y -q lua5.1
+      - name: Build Forge from pinned Polestar release
+        working-directory: polestar-tools/rust
+        run: cargo build --profile quick --locked -p forge
+      - name: Build public reference data
+        uses: ./polestar-tools/.github/actions/public-data
+        with:
+          forge: ${{ github.workspace }}/polestar-tools/rust/target/quick/forge
+          root: polestar-tools
+      - name: Generate official Spanish translation templates
+        working-directory: polestar-tools
+        run: |
+          rust/target/quick/forge i18n guides sync esMX esES --root . \
+            --data data/forever --pack "$GITHUB_WORKSPACE/pack"
+      - name: Apply Spanish catalog and check token coverage
+        run: |
+          args=()
+          if [[ "$GITHUB_REF_TYPE" != "tag" ]]; then args+=(--allow-incomplete); fi
+          python3 pack/scripts/fill_locales.py --pack "$GITHUB_WORKSPACE/pack" \
+            --report "$RUNNER_TEMP/spanish-report.json" "${args[@]}"
+      - name: Validate native locale files with Forge
+        working-directory: polestar-tools
+        run: |
+          rust/target/quick/forge i18n guides check esMX esES --root . \
+            --data data/forever --pack "$GITHUB_WORKSPACE/pack"
+      - name: Upload generated locales
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: spanish-locales
+          path: pack/locales/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Upload translation coverage report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: spanish-report
+          path: ${{ runner.temp }}/spanish-report.json
+          if-no-files-found: ignore
+          retention-days: 14

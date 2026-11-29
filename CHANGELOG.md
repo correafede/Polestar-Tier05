@@ -1,3 +1,11 @@
+# v1.0.3 — Spanish localization (esMX / esES)
+
+- Added neutral Spanish translations for all 33 step titles, 120 unique instructions/tips, quest and item label fallbacks, and pack metadata (207 catalog entries).
+- Use the official Forge i18n sync/check commands to derive native locale keys from the current guide; preserve exact game-name tokens and keep English as the normal fallback.
+- Generate locale files on GitHub Actions using Polestar v0.4.3.1 and public reference data. The separate preview job reports gaps; a tag-triggered release requires all generated entries to be translated and pass Forge checks before the upload job can run.
+- Package only the generated Spanish locale data files, not the Python tooling or translation catalog. Preserve the existing English guide, identifiers, navigation and hotfix.
+- Public reference data may differ from Polestar's website build, so official build validation and in-game Spanish review remain required. Unverified custom item/quest names may remain in English for searchability.
+
 # v1.0.2 — Fel Elemental Rod compiler hotfix
 
 - Replace the invalid `complete ... npc` goal for A Shifty Merchant with `collect 21939 ... quest 8928.1 x1`, keeping the live waypoint.
