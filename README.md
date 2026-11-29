@@ -4,7 +4,7 @@ By **JazzInMyPants**. A Polestar community guide for the complete Dungeon Set 2 
 
 ## Status
 
-Converted from the v4 import guide. The source has not yet passed the Polestar compiler or full in-game playtesting. Quest IDs, coordinates, conditional branches and travel behavior need review before public release. Navigation is handled by Polestar; no guarantee of optimal routing.
+Version 1.0.0 compiled with no errors and 351 warnings. Version 1.0.1 addresses zone declarations and missing quest-objective navigation points; see [CHANGELOG.md](CHANGELOG.md). The new version is awaiting official compiler validation and full in-game testing. Some Forever-specific quest IDs remain absent from Polestar's reference data. Navigation is handled by Polestar; no guarantee of optimal routing.
 
 ## Publish
 

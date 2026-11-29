@@ -5,133 +5,160 @@ zone map 1455
 category Dungeons
 folder Dungeon Sets
 author JazzInMyPants
-version 1
+version 2
 coords live
 keywords Tier 0.5, T0.5, Dungeon Set 2, Valthalak, Wildheart, Feralheart, Beaststalker, Beastmaster, Magister, Sorcerer, Lightforge, Soulforge, Devout, Virtuous, Shadowcraft, Darkmantle, Elements, Five Thunders, Dreadmist, Deathmist, Valor, Heroism
 why Complete all four Dungeon Set 2 exchanges for your class and faction; choose the rewards for your specialization.
 reward text Complete the four Dungeon Set 2 armor exchanges.
 
 step S1 - 01. An Earnest Proposition
+  zone map 1455
   tip Collect your class's Tier 0 wrists and faction samples. Choose your desired specialization before exchanging.
-  accept 84147 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Druid
-  complete 84147 "An Earnest Proposition" only Alliance,Druid -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Wildheart Bracers. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank).
-  turnin 84147 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Druid -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Wildheart Bracers. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank).
-  accept 84148 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Hunter
-  complete 84148 "An Earnest Proposition" only Alliance,Hunter -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Beaststalker's Bindings. Upgrade to Beastmaster. Reward selection: choose your Hunter reward.
-  turnin 84148 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Hunter -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Beaststalker's Bindings. Upgrade to Beastmaster. Reward selection: choose your Hunter reward.
-  accept 84149 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Mage
-  complete 84149 "An Earnest Proposition" only Alliance,Mage -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Magister's Bindings. Upgrade to Sorcerer. Reward selection: choose your Mage reward.
-  turnin 84149 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Mage -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Magister's Bindings. Upgrade to Sorcerer. Reward selection: choose your Mage reward.
-  accept 84150 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Paladin
-  complete 84150 "An Earnest Proposition" only Alliance,Paladin -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Lightforge Bracers. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection).
-  turnin 84150 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Paladin -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Lightforge Bracers. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection).
-  accept 84151 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Priest
-  complete 84151 "An Earnest Proposition" only Alliance,Priest -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Devout Bracers. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow).
-  turnin 84151 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Priest -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Devout Bracers. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow).
-  accept 84152 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Rogue
-  complete 84152 "An Earnest Proposition" only Alliance,Rogue -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Shadowcraft Bracers. Upgrade to Darkmantle. Reward selection: choose your Rogue reward.
-  turnin 84152 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Rogue -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Shadowcraft Bracers. Upgrade to Darkmantle. Reward selection: choose your Rogue reward.
-  accept 84153 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warlock
-  complete 84153 "An Earnest Proposition" only Alliance,Warlock -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Dreadmist Bracers. Upgrade to Deathmist. Reward selection: choose your Warlock reward.
-  turnin 84153 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warlock -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Dreadmist Bracers. Upgrade to Deathmist. Reward selection: choose your Warlock reward.
-  accept 84154 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warrior
-  complete 84154 "An Earnest Proposition" only Alliance,Warrior -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Bracers of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS).
-  turnin 84154 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warrior -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Bracers of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS).
+  accept 84147 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid
+  collect 21928 "Winterspring Blood Sample" quest 84147.1 x15 @52,15.8 map 1452 live only Alliance,Druid -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84147 "An Earnest Proposition" @43.5,52.6 map 1455 live only Alliance,Druid -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Wildheart Bracers. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank).
+  turnin 84147 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Wildheart Bracers. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank).
+  accept 84148 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Hunter
+  collect 21928 "Winterspring Blood Sample" quest 84148.1 x15 @52,15.8 map 1452 live only Alliance,Hunter -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84148 "An Earnest Proposition" @43.5,52.6 map 1455 live only Alliance,Hunter -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Beaststalker's Bindings. Upgrade to Beastmaster. Reward selection: choose your Hunter reward.
+  turnin 84148 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Hunter -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Beaststalker's Bindings. Upgrade to Beastmaster. Reward selection: choose your Hunter reward.
+  accept 84149 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Mage
+  collect 21928 "Winterspring Blood Sample" quest 84149.1 x15 @52,15.8 map 1452 live only Alliance,Mage -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84149 "An Earnest Proposition" @43.5,52.6 map 1455 live only Alliance,Mage -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Magister's Bindings. Upgrade to Sorcerer. Reward selection: choose your Mage reward.
+  turnin 84149 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Mage -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Magister's Bindings. Upgrade to Sorcerer. Reward selection: choose your Mage reward.
+  accept 84150 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Paladin
+  collect 21928 "Winterspring Blood Sample" quest 84150.1 x15 @52,15.8 map 1452 live only Alliance,Paladin -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84150 "An Earnest Proposition" @43.5,52.6 map 1455 live only Alliance,Paladin -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Lightforge Bracers. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection).
+  turnin 84150 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Paladin -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Lightforge Bracers. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection).
+  accept 84151 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Priest
+  complete 84151 "An Earnest Proposition" @52,15.8 map 1452 live only Alliance,Priest -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Devout Bracers. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow).
+  turnin 84151 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Priest -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Devout Bracers. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow).
+  accept 84152 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Rogue
+  collect 21928 "Winterspring Blood Sample" quest 84152.1 x15 @52,15.8 map 1452 live only Alliance,Rogue -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84152 "An Earnest Proposition" @43.5,52.6 map 1455 live only Alliance,Rogue -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Shadowcraft Bracers. Upgrade to Darkmantle. Reward selection: choose your Rogue reward.
+  turnin 84152 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Rogue -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Shadowcraft Bracers. Upgrade to Darkmantle. Reward selection: choose your Rogue reward.
+  accept 84153 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warlock
+  complete 84153 "An Earnest Proposition" @52,15.8 map 1452 live only Alliance,Warlock -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Dreadmist Bracers. Upgrade to Deathmist. Reward selection: choose your Warlock reward.
+  turnin 84153 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warlock -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Dreadmist Bracers. Upgrade to Deathmist. Reward selection: choose your Warlock reward.
+  accept 84154 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warrior
+  collect 21928 "Winterspring Blood Sample" quest 84154.1 x15 @52,15.8 map 1452 live only Alliance,Warrior -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84154 "An Earnest Proposition" @43.5,52.6 map 1455 live only Alliance,Warrior -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Bracers of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS).
+  turnin 84154 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warrior -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Bracers of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS).
   accept 84155 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Druid
-  complete 84155 "An Earnest Proposition" only Horde,Druid -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Wildheart Bracers. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank).
+  collect 22381 "Silithus Venom Sample" quest 84155.1 x15 @56.1,30.2 map 1451 live only Horde,Druid -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84155 "An Earnest Proposition" @35,38.3 map 1454 live only Horde,Druid -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Wildheart Bracers. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank).
   turnin 84155 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Druid -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Wildheart Bracers. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank).
   accept 84156 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Hunter
-  complete 84156 "An Earnest Proposition" only Horde,Hunter -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Beaststalker's Bindings. Upgrade to Beastmaster. Reward selection: choose your Hunter reward.
+  collect 22381 "Silithus Venom Sample" quest 84156.1 x15 @56.1,30.2 map 1451 live only Horde,Hunter -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84156 "An Earnest Proposition" @35,38.3 map 1454 live only Horde,Hunter -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Beaststalker's Bindings. Upgrade to Beastmaster. Reward selection: choose your Hunter reward.
   turnin 84156 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Hunter -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Beaststalker's Bindings. Upgrade to Beastmaster. Reward selection: choose your Hunter reward.
   accept 84157 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Mage
-  complete 84157 "An Earnest Proposition" only Horde,Mage -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Magister's Bindings. Upgrade to Sorcerer. Reward selection: choose your Mage reward.
+  collect 22381 "Silithus Venom Sample" quest 84157.1 x15 @56.1,30.2 map 1451 live only Horde,Mage -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84157 "An Earnest Proposition" @35,38.3 map 1454 live only Horde,Mage -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Magister's Bindings. Upgrade to Sorcerer. Reward selection: choose your Mage reward.
   turnin 84157 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Mage -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Magister's Bindings. Upgrade to Sorcerer. Reward selection: choose your Mage reward.
   accept 84158 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Priest
-  complete 84158 "An Earnest Proposition" only Horde,Priest -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Devout Bracers. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow).
+  collect 22381 "Silithus Venom Sample" quest 84158.1 x15 @56.1,30.2 map 1451 live only Horde,Priest -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84158 "An Earnest Proposition" @35,38.3 map 1454 live only Horde,Priest -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Devout Bracers. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow).
   turnin 84158 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Priest -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Devout Bracers. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow).
   accept 84159 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Rogue
-  complete 84159 "An Earnest Proposition" only Horde,Rogue -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Shadowcraft Bracers. Upgrade to Darkmantle. Reward selection: choose your Rogue reward.
+  collect 22381 "Silithus Venom Sample" quest 84159.1 x15 @56.1,30.2 map 1451 live only Horde,Rogue -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84159 "An Earnest Proposition" @35,38.3 map 1454 live only Horde,Rogue -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Shadowcraft Bracers. Upgrade to Darkmantle. Reward selection: choose your Rogue reward.
   turnin 84159 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Rogue -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Shadowcraft Bracers. Upgrade to Darkmantle. Reward selection: choose your Rogue reward.
   accept 84160 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Shaman
-  complete 84160 "An Earnest Proposition" only Horde,Shaman -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Bindings of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement).
+  collect 22381 "Silithus Venom Sample" quest 84160.1 x15 @56.1,30.2 map 1451 live only Horde,Shaman -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84160 "An Earnest Proposition" @35,38.3 map 1454 live only Horde,Shaman -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Bindings of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement).
   turnin 84160 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Shaman -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Bindings of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement).
   accept 84161 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Warlock
-  complete 84161 "An Earnest Proposition" only Horde,Warlock -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Dreadmist Bracers. Upgrade to Deathmist. Reward selection: choose your Warlock reward.
+  collect 22381 "Silithus Venom Sample" quest 84161.1 x15 @56.1,30.2 map 1451 live only Horde,Warlock -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84161 "An Earnest Proposition" @35,38.3 map 1454 live only Horde,Warlock -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Dreadmist Bracers. Upgrade to Deathmist. Reward selection: choose your Warlock reward.
   turnin 84161 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Warlock -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Dreadmist Bracers. Upgrade to Deathmist. Reward selection: choose your Warlock reward.
   accept 84162 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Warrior
-  complete 84162 "An Earnest Proposition" only Horde,Warrior -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Bracers of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS).
+  collect 22381 "Silithus Venom Sample" quest 84162.1 x15 @56.1,30.2 map 1451 live only Horde,Warrior -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 84162 "An Earnest Proposition" @35,38.3 map 1454 live only Horde,Warrior -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Bracers of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS).
   turnin 84162 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Warrior -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Bracers of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS).
-  accept 97447 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Shaman
-  complete 97447 "An Earnest Proposition" only Alliance,Shaman -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Bindings of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement).
-  turnin 97447 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 era only Alliance,Shaman -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Bindings of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement).
+  accept 97447 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Shaman
+  collect 21928 "Winterspring Blood Sample" quest 97447.1 x15 @52,15.8 map 1452 live only Alliance,Shaman -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 97447 "An Earnest Proposition" @43.5,52.6 map 1455 live only Alliance,Shaman -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Bindings of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement).
+  turnin 97447 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Shaman -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Bindings of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement).
   accept 97411 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Paladin
-  complete 97411 "An Earnest Proposition" only Horde,Paladin -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Lightforge Bracers. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection).
+  collect 22381 "Silithus Venom Sample" quest 97411.1 x15 @56.1,30.2 map 1451 live only Horde,Paladin -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
+  complete 97411 "An Earnest Proposition" @35,38.3 map 1454 live only Horde,Paladin -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Lightforge Bracers. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection).
   turnin 97411 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Paladin -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Lightforge Bracers. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection).
 
 step S2 - 02. A Supernatural Device
+  zone map 1446
   tip Take the sealed container to Mux in Gadgetzan, Tanaris.
-  accept 8922 "A Supernatural Device" npc 16013 @43.5,52.6 map 1455 era only Alliance
-  turnin 8922 "A Supernatural Device" npc 16014 @52.5,27.2 map 1446 era only Alliance
+  accept 8922 "A Supernatural Device" npc 16013 @43.5,52.6 map 1455 live only Alliance
+  turnin 8922 "A Supernatural Device" npc 16014 @52.5,27.2 map 1446 live only Alliance
   accept 8923 "A Supernatural Device" npc 16012 @35.0,38.3 map 1454 live only Horde
-  turnin 8923 "A Supernatural Device" npc 16014 @52.5,27.2 map 1446 era only Horde
+  turnin 8923 "A Supernatural Device" npc 16014 @52.5,27.2 map 1446 live only Horde
 
 step S2 - 03. The Ectoplasmic Distiller
+  zone map 1428
   tip Gather 25 Volcanic Ash from ash piles in Burning Steppes. Buy/craft 1 Delicate Arcanite Converter, 4 Greater Eternal Essence and 10 Stonescale Oil; bring 40g.
-  accept 8921 "The Ectoplasmic Distiller" npc 16014 @52.5,27.2 map 1446 era
-  complete 8921 "The Ectoplasmic Distiller" -- Gather 25 Volcanic Ash from ash piles in Burning Steppes. Buy/craft 1 Delicate Arcanite Converter, 4 Greater Eternal Essence and 10 Stonescale Oil; bring 40g.
-  turnin 8921 "The Ectoplasmic Distiller" npc 16014 @52.5,27.2 map 1446 era
+  accept 8921 "The Ectoplasmic Distiller" npc 16014 @52.5,27.2 map 1446 live
+  collect 22338 "Volcanic Ash" quest 8921.4 x25 @50.3,35.2 map 1428 live -- Gather ash near lava pools in Burning Steppes.
+  complete 8921 "The Ectoplasmic Distiller" @52.5,27.2 map 1446 live -- Gather 25 Volcanic Ash from ash piles in Burning Steppes. Buy/craft 1 Delicate Arcanite Converter, 4 Greater Eternal Essence and 10 Stonescale Oil; bring 40g.
+  turnin 8921 "The Ectoplasmic Distiller" npc 16014 @52.5,27.2 map 1446 live
 
 step S2 - 04. Hunting for Ectoplasm
-  tip Place the Ectoplasmic Distiller near ghosts and kill within 20 yards. Each placement uses Goblin Rocket Fuel and lasts about 5 minutes. Stable: ghosts in Eastern Plaguelands; Frozen: ghosts in Winterspring (Lake Kel'Theril); Scorched: Tortured Sentinels/Druids in Silithus. While in Winterspring buy the 40g Fel Elemental Rod from Vi'el (58.9, 78.4).
-  accept 8924 "Hunting for Ectoplasm" npc 16014 @52.5,27.2 map 1446 era
-  complete 8924 "Hunting for Ectoplasm" -- Place the Ectoplasmic Distiller near ghosts and kill within 20 yards. Each placement uses Goblin Rocket Fuel and lasts about 5 minutes. Stable: ghosts in Eastern Plaguelands; Frozen: ghosts in Winterspring (Lake Kel'Theril); Scorched: Tortured Sentinels/Druids in Silithus. While in Winterspring buy the 40g Fel Elemental Rod from Vi'el (58.9, 78.4).
-  turnin 8924 "Hunting for Ectoplasm" npc 16014 @52.5,27.2 map 1446 era
+  zone map 1451
+  tip Place the Ectoplasmic Distiller near ghosts and kill within 20 yards. Each placement uses Goblin Rocket Fuel and lasts about 5 minutes. Stable: ghosts in Eastern Plaguelands; Frozen: ghosts in Winterspring (Lake Kel'Theril); Scorched: Tortured Sentinels/Druids in Silithus. While in Winterspring optionally buy the 40g Fel Elemental Rod from Vi'el (58.9, 78.4).
+  accept 8924 "Hunting for Ectoplasm" npc 16014 @52.5,27.2 map 1446 live
+  collect 21937 "Scorched Ectoplasm" quest 8924.1 x12 @60.9,58.4 map 1451 live -- Use the distiller at Southwind Village; kill Tortured Druids and Sentinels.
+  collect 21936 "Frozen Ectoplasm" quest 8924.2 x12 @51.2,45.7 map 1452 live -- Use the distiller near the ghosts of Lake Kel'Theril.
+  collect 21935 "Stable Ectoplasm" quest 8924.3 x12 @52.2,53.2 map 1423 live -- Use the distiller near the ghosts in Eastern Plaguelands.
+  turnin 8924 "Hunting for Ectoplasm" npc 16014 @52.5,27.2 map 1446 live
 
 step S2 - 05. A Portable Power Source
+  zone map 1428
   tip Kill Magma Lord Bokk in the lava west of the Pillar of Ash, Burning Steppes. Loot his Magma Core and return to Mux.
-  accept 8925 "A Portable Power Source" npc 16014 @52.5,27.2 map 1446 era
-  complete 8925 "A Portable Power Source" -- Kill Magma Lord Bokk in the lava west of the Pillar of Ash, Burning Steppes. Loot his Magma Core and return to Mux.
-  turnin 8925 "A Portable Power Source" npc 16014 @52.5,27.2 map 1446 era
+  accept 8925 "A Portable Power Source" npc 16014 @52.5,27.2 map 1446 live
+  collect 21938 "Magma Core" quest 8925.1 x1 @35.4,57.8 map 1428 live -- Kill Magma Lord Bokk (NPC 16043) and loot the core.
+  turnin 8925 "A Portable Power Source" npc 16014 @52.5,27.2 map 1446 live
 
 step S2 - 06. A Shifty Merchant
+  zone map 1452
   tip Buy the Fel Elemental Rod for 40g from Vi'el, an imp inside the first cave at Darkwhisper Gorge, southern Winterspring. If already bought, go straight back to Mux.
-  accept 8928 "A Shifty Merchant" npc 16014 @52.5,27.2 map 1446 era
-  complete 8928 "A Shifty Merchant" @58.9,78.4 map 1452 live -- Buy the Fel Elemental Rod for 40g from Vi'el, an imp inside the first cave at Darkwhisper Gorge, southern Winterspring. If already bought, go straight back to Mux.
-  turnin 8928 "A Shifty Merchant" npc 16014 @52.5,27.2 map 1446 era
+  accept 8928 "A Shifty Merchant" npc 16014 @52.5,27.2 map 1446 live
+  complete 8928 "A Shifty Merchant" npc 16015 @58.9,78.4 map 1452 live -- Buy the Fel Elemental Rod for 40g from Vi'el, an imp inside the first cave at Darkwhisper Gorge, southern Winterspring. If already bought, go straight back to Mux.
+  turnin 8928 "A Shifty Merchant" npc 16014 @52.5,27.2 map 1446 live
 
 step S2 - 07. Return to Deliana / Mokvar
+  zone map 1454
   tip Return to your faction quest giver with the Extra-Dimensional Ghost Revealer. Keep it for Anthion and Bodley.
-  accept 8977 "Return to Deliana" npc 16014 @52.5,27.2 map 1446 era only Alliance
-  turnin 8977 "Return to Deliana" npc 16013 @43.5,52.6 map 1455 era only Alliance
-  accept 8978 "Return to Mokvar" npc 16014 @52.5,27.2 map 1446 era only Horde
+  accept 8977 "Return to Deliana" npc 16014 @52.5,27.2 map 1446 live only Alliance
+  turnin 8977 "Return to Deliana" npc 16013 @43.5,52.6 map 1455 live only Alliance
+  accept 8978 "Return to Mokvar" npc 16014 @52.5,27.2 map 1446 live only Horde
   turnin 8978 "Return to Mokvar" npc 16012 @35.0,38.3 map 1454 live only Horde
 
 step S2 - 08. Just Compensation
+  zone map 1455
   tip Exchange your class's Tier 0 belt and gloves; open any reward package.
-  accept 84163 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Druid
+  accept 84163 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid
   complete 84163 "Just Compensation" only Alliance,Druid -- Bring Wildheart Belt and Wildheart Gloves. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered.
-  turnin 84163 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Druid -- Bring Wildheart Belt and Wildheart Gloves. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered.
-  accept 84164 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Hunter
+  turnin 84163 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid -- Bring Wildheart Belt and Wildheart Gloves. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered.
+  accept 84164 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Hunter
   complete 84164 "Just Compensation" only Alliance,Hunter -- Bring Beaststalker's Belt and Beaststalker's Gloves. Upgrade to Beastmaster. Reward selection: choose your Hunter reward. Open the reward package if one is offered.
-  turnin 84164 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Hunter -- Bring Beaststalker's Belt and Beaststalker's Gloves. Upgrade to Beastmaster. Reward selection: choose your Hunter reward. Open the reward package if one is offered.
-  accept 84165 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Mage
+  turnin 84164 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Hunter -- Bring Beaststalker's Belt and Beaststalker's Gloves. Upgrade to Beastmaster. Reward selection: choose your Hunter reward. Open the reward package if one is offered.
+  accept 84165 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Mage
   complete 84165 "Just Compensation" only Alliance,Mage -- Bring Magister's Belt and Magister's Gloves. Upgrade to Sorcerer. Reward selection: choose your Mage reward. Open the reward package if one is offered.
-  turnin 84165 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Mage -- Bring Magister's Belt and Magister's Gloves. Upgrade to Sorcerer. Reward selection: choose your Mage reward. Open the reward package if one is offered.
-  accept 84166 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Paladin
+  turnin 84165 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Mage -- Bring Magister's Belt and Magister's Gloves. Upgrade to Sorcerer. Reward selection: choose your Mage reward. Open the reward package if one is offered.
+  accept 84166 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Paladin
   complete 84166 "Just Compensation" only Alliance,Paladin -- Bring Lightforge Belt and Lightforge Gauntlets. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered.
-  turnin 84166 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Paladin -- Bring Lightforge Belt and Lightforge Gauntlets. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered.
-  accept 84167 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Priest
+  turnin 84166 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Paladin -- Bring Lightforge Belt and Lightforge Gauntlets. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered.
+  accept 84167 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Priest
   complete 84167 "Just Compensation" only Alliance,Priest -- Bring Devout Belt and Devout Gloves. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow). Open the reward package if one is offered.
-  turnin 84167 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Priest -- Bring Devout Belt and Devout Gloves. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow). Open the reward package if one is offered.
-  accept 84168 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Rogue
+  turnin 84167 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Priest -- Bring Devout Belt and Devout Gloves. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow). Open the reward package if one is offered.
+  accept 84168 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Rogue
   complete 84168 "Just Compensation" only Alliance,Rogue -- Bring Shadowcraft Belt and Shadowcraft Gloves. Upgrade to Darkmantle. Reward selection: choose your Rogue reward. Open the reward package if one is offered.
-  turnin 84168 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Rogue -- Bring Shadowcraft Belt and Shadowcraft Gloves. Upgrade to Darkmantle. Reward selection: choose your Rogue reward. Open the reward package if one is offered.
-  accept 84169 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warlock
+  turnin 84168 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Rogue -- Bring Shadowcraft Belt and Shadowcraft Gloves. Upgrade to Darkmantle. Reward selection: choose your Rogue reward. Open the reward package if one is offered.
+  accept 84169 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warlock
   complete 84169 "Just Compensation" only Alliance,Warlock -- Bring Dreadmist Belt and Dreadmist Wraps. Upgrade to Deathmist. Reward selection: choose your Warlock reward. Open the reward package if one is offered.
-  turnin 84169 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warlock -- Bring Dreadmist Belt and Dreadmist Wraps. Upgrade to Deathmist. Reward selection: choose your Warlock reward. Open the reward package if one is offered.
-  accept 84170 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warrior
+  turnin 84169 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warlock -- Bring Dreadmist Belt and Dreadmist Wraps. Upgrade to Deathmist. Reward selection: choose your Warlock reward. Open the reward package if one is offered.
+  accept 84170 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warrior
   complete 84170 "Just Compensation" only Alliance,Warrior -- Bring Belt of Valor and Gauntlets of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered.
-  turnin 84170 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warrior -- Bring Belt of Valor and Gauntlets of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered.
+  turnin 84170 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warrior -- Bring Belt of Valor and Gauntlets of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered.
   accept 84171 "Just Compensation" npc 16012 @35.0,38.3 map 1454 live only Horde,Druid
   complete 84171 "Just Compensation" only Horde,Druid -- Bring Wildheart Belt and Wildheart Gloves. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered.
   turnin 84171 "Just Compensation" npc 16012 @35.0,38.3 map 1454 live only Horde,Druid -- Bring Wildheart Belt and Wildheart Gloves. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered.
@@ -156,86 +183,95 @@ step S2 - 08. Just Compensation
   accept 84178 "Just Compensation" npc 16012 @35.0,38.3 map 1454 live only Horde,Warrior
   complete 84178 "Just Compensation" only Horde,Warrior -- Bring Belt of Valor and Gauntlets of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered.
   turnin 84178 "Just Compensation" npc 16012 @35.0,38.3 map 1454 live only Horde,Warrior -- Bring Belt of Valor and Gauntlets of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered.
-  accept 97448 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Shaman
+  accept 97448 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Shaman
   complete 97448 "Just Compensation" only Alliance,Shaman -- Bring Cord of Elements and Gauntlets of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement). Open the reward package if one is offered.
-  turnin 97448 "Just Compensation" npc 16013 @43.5,52.6 map 1455 era only Alliance,Shaman -- Bring Cord of Elements and Gauntlets of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement). Open the reward package if one is offered.
+  turnin 97448 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Shaman -- Bring Cord of Elements and Gauntlets of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement). Open the reward package if one is offered.
   accept 97412 "Just Compensation" npc 16012 @35.0,38.3 map 1454 live only Horde,Paladin
   complete 97412 "Just Compensation" only Horde,Paladin -- Bring Lightforge Belt and Lightforge Gauntlets. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered.
   turnin 97412 "Just Compensation" npc 16012 @35.0,38.3 map 1454 live only Horde,Paladin -- Bring Lightforge Belt and Lightforge Gauntlets. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered.
 
 step S3 - 09. In Search of Anthion
+  zone map 1423
   tip At the main (Living) Stratholme entrance in Eastern Plaguelands, use the Extra-Dimensional Ghost Revealer to see Anthion.
-  accept 8929 "In Search of Anthion" npc 16013 @43.5,52.6 map 1455 era only Alliance
+  accept 8929 "In Search of Anthion" npc 16013 @43.5,52.6 map 1455 live only Alliance
   turnin 8929 "In Search of Anthion" npc 16016 @26.1,11.3 map 1423 era only Alliance
   accept 8930 "In Search of Anthion" npc 16012 @35.0,38.3 map 1454 live only Horde
   turnin 8930 "In Search of Anthion" npc 16016 @26.1,11.3 map 1423 era only Horde
 
 step S3 - 10. Dead Man's Plea
+  zone map 1423
   tip Form a 5-player group and enter Stratholme Undead via the service entrance. The 45-minute event starts at the gate, not when accepting the quest. Defeat Baron Rivendare in time to rescue Ysida; speak to her before leaving.
   accept 8945 "Dead Man's Plea" npc 16016 @26.1,11.3 map 1423 era
-  complete 8945 "Dead Man's Plea" -- Form a 5-player group and enter Stratholme Undead via the service entrance. The 45-minute event starts at the gate, not when accepting the quest. Defeat Baron Rivendare in time to rescue Ysida; speak to her before leaving.
+  complete 8945 "Dead Man's Plea" @26.1,11.3 map 1423 live -- Form a 5-player group and enter Stratholme Undead via the service entrance. The 45-minute event starts at the gate, not when accepting the quest. Defeat Baron Rivendare in time to rescue Ysida; speak to her before leaving.
   turnin 8945 "Dead Man's Plea"
 
 step S3 - 11. Proof of Life
+  zone map 1423
   tip Accept from rescued Ysida and return to Anthion outside the main entrance. Use the Ghost Revealer.
   accept 8946 "Proof of Life"
   turnin 8946 "Proof of Life" npc 16016 @26.1,11.3 map 1423 era
 
 step S3 - 12. Anthion's Strange Request
+  zone map 1423
   tip Buy or craft 3 Dark Iron Bars, 20 Enchanted Leather, 3 Mooncloth and 4 Cured Rugged Hides. Bring them to Anthion.
   accept 8947 "Anthion's Strange Request" npc 16016 @26.1,11.3 map 1423 era
-  complete 8947 "Anthion's Strange Request" -- Buy or craft 3 Dark Iron Bars, 20 Enchanted Leather, 3 Mooncloth and 4 Cured Rugged Hides. Bring them to Anthion.
+  complete 8947 "Anthion's Strange Request" @26.1,11.3 map 1423 live -- Buy or craft 3 Dark Iron Bars, 20 Enchanted Leather, 3 Mooncloth and 4 Cured Rugged Hides. Bring them to Anthion.
   turnin 8947 "Anthion's Strange Request" npc 16016 @26.1,11.3 map 1423 era
 
 step S3 - 13. Anthion's Old Friend
+  zone map 1444
   tip Go to the Dire Maul library (Athenaeum) in Feralas, accessible through North or West. Arrange door/key access if necessary; find Falrin Treeshaper.
   accept 8948 "Anthion's Old Friend" npc 16016 @26.1,11.3 map 1423 era
   turnin 8948 "Anthion's Old Friend" npc 16032
 
 step S3 - 14. Falrin's Vendetta
-  tip Loot 25 Ogre Warbeads from ogres in Dire Maul (North/outside) or Blackrock Spire. Return to Falrin in the library.
+  zone map 1444
+  tip Loot 25 Ogre Warbeads from ogres inside Dire Maul North or Blackrock Spire. Return to Falrin in the library.
   accept 8949 "Falrin's Vendetta" npc 16032
-  complete 8949 "Falrin's Vendetta" -- Loot 25 Ogre Warbeads from ogres in Dire Maul (North/outside) or Blackrock Spire. Return to Falrin in the library.
+  collect 21982 "Ogre Warbeads" quest 8949.1 x25 @60.3,31.8 map 1444 live -- Waypoint is the Dire Maul approach; farm ogres inside Dire Maul North or Blackrock Spire, then return to Falrin.
   turnin 8949 "Falrin's Vendetta" npc 16032
 
 step S3 - 15. The Instigator's Enchantment
+  zone map 1444
   tip Collect Jeering Spectre's Essence from ghosts in Dire Maul West, plus 4 Dark Runes and 8 Large Brilliant Shards.
   accept 8950 "The Instigator's Enchantment" npc 16032
-  complete 8950 "The Instigator's Enchantment" -- Collect Jeering Spectre's Essence from ghosts in Dire Maul West, plus 4 Dark Runes and 8 Large Brilliant Shards.
+  complete 8950 "The Instigator's Enchantment" @60.3,31.8 map 1444 live -- Collect Jeering Spectre's Essence from ghosts in Dire Maul West, plus 4 Dark Runes and 8 Large Brilliant Shards.
   turnin 8950 "The Instigator's Enchantment" npc 16032
 
 step S3 - 16. The Challenge
-  tip Take the Banner of Provocation into Blackrock Depths with a 5-player group. Plant it in the Ring of Law before the normal arena event starts. Kill Theldren and his team; loot the Top Piece of Lord Valthalak's Amulet. Return to Anthion.
+  zone map 1428
+  tip Take the Banner of Provocation into Blackrock Depths with a 5-player group. Place it in the Ring of Law when High Justice Grimstone sentences the group. Kill Theldren and his team; loot the Top Piece of Lord Valthalak's Amulet. Return to Anthion.
   accept 9015 "The Challenge" npc 16032
-  complete 9015 "The Challenge" -- Take the Banner of Provocation into Blackrock Depths with a 5-player group. Plant it in the Ring of Law before the normal arena event starts. Kill Theldren and his team; loot the Top Piece of Lord Valthalak's Amulet. Return to Anthion.
+  complete 9015 "The Challenge" @29.4,38.3 map 1428 live -- Take the Banner of Provocation into Blackrock Depths with a 5-player group. Place it in the Ring of Law when High Justice Grimstone sentences the group. Kill Theldren and his team; loot the Top Piece of Lord Valthalak's Amulet. Return to Anthion.
   turnin 9015 "The Challenge" npc 16016 @26.1,11.3 map 1423 era
 
 step S3 - 17. Anthion's Parting Words
+  zone map 1423
   tip Exchange your class's Tier 0 boots, legs and shoulders; open any reward package.
   accept 84179 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 era only Alliance,Druid
   complete 84179 "Anthion's Parting Words" only Alliance,Druid -- Bring Wildheart Boots, Wildheart Kilt and Wildheart Spaulders. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  turnin 84179 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 era only Alliance,Druid -- Bring Wildheart Boots, Wildheart Kilt and Wildheart Spaulders. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
+  turnin 84179 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid -- Bring Wildheart Boots, Wildheart Kilt and Wildheart Spaulders. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   accept 84180 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 era only Alliance,Hunter
   complete 84180 "Anthion's Parting Words" only Alliance,Hunter -- Bring Beaststalker's Boots, Beaststalker's Pants and Beaststalker's Mantle. Upgrade to Beastmaster. Reward selection: choose your Hunter reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  turnin 84180 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 era only Alliance,Hunter -- Bring Beaststalker's Boots, Beaststalker's Pants and Beaststalker's Mantle. Upgrade to Beastmaster. Reward selection: choose your Hunter reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
+  turnin 84180 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Hunter -- Bring Beaststalker's Boots, Beaststalker's Pants and Beaststalker's Mantle. Upgrade to Beastmaster. Reward selection: choose your Hunter reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   accept 84181 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 era only Alliance,Mage
   complete 84181 "Anthion's Parting Words" only Alliance,Mage -- Bring Magister's Boots, Magister's Leggings and Magister's Mantle. Upgrade to Sorcerer. Reward selection: choose your Mage reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  turnin 84181 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 era only Alliance,Mage -- Bring Magister's Boots, Magister's Leggings and Magister's Mantle. Upgrade to Sorcerer. Reward selection: choose your Mage reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
+  turnin 84181 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Mage -- Bring Magister's Boots, Magister's Leggings and Magister's Mantle. Upgrade to Sorcerer. Reward selection: choose your Mage reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   accept 84182 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 era only Alliance,Paladin
   complete 84182 "Anthion's Parting Words" only Alliance,Paladin -- Bring Lightforge Boots, Lightforge Legplates and Lightforge Spaulders. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  turnin 84182 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 era only Alliance,Paladin -- Bring Lightforge Boots, Lightforge Legplates and Lightforge Spaulders. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
+  turnin 84182 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Paladin -- Bring Lightforge Boots, Lightforge Legplates and Lightforge Spaulders. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   accept 84183 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 era only Alliance,Priest
   complete 84183 "Anthion's Parting Words" only Alliance,Priest -- Bring Devout Sandals, Devout Skirt and Devout Mantle. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  turnin 84183 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 era only Alliance,Priest -- Bring Devout Sandals, Devout Skirt and Devout Mantle. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
+  turnin 84183 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Priest -- Bring Devout Sandals, Devout Skirt and Devout Mantle. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   accept 84184 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 era only Alliance,Rogue
   complete 84184 "Anthion's Parting Words" only Alliance,Rogue -- Bring Shadowcraft Boots, Shadowcraft Pants and Shadowcraft Spaulders. Upgrade to Darkmantle. Reward selection: choose your Rogue reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  turnin 84184 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 era only Alliance,Rogue -- Bring Shadowcraft Boots, Shadowcraft Pants and Shadowcraft Spaulders. Upgrade to Darkmantle. Reward selection: choose your Rogue reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
+  turnin 84184 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Rogue -- Bring Shadowcraft Boots, Shadowcraft Pants and Shadowcraft Spaulders. Upgrade to Darkmantle. Reward selection: choose your Rogue reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   accept 84185 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 era only Alliance,Warlock
   complete 84185 "Anthion's Parting Words" only Alliance,Warlock -- Bring Dreadmist Sandals, Dreadmist Leggings and Dreadmist Mantle. Upgrade to Deathmist. Reward selection: choose your Warlock reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  turnin 84185 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warlock -- Bring Dreadmist Sandals, Dreadmist Leggings and Dreadmist Mantle. Upgrade to Deathmist. Reward selection: choose your Warlock reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
+  turnin 84185 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warlock -- Bring Dreadmist Sandals, Dreadmist Leggings and Dreadmist Mantle. Upgrade to Deathmist. Reward selection: choose your Warlock reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   accept 84186 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 era only Alliance,Warrior
   complete 84186 "Anthion's Parting Words" only Alliance,Warrior -- Bring Boots of Valor, Legplates of Valor and Spaulders of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  turnin 84186 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warrior -- Bring Boots of Valor, Legplates of Valor and Spaulders of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
+  turnin 84186 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warrior -- Bring Boots of Valor, Legplates of Valor and Spaulders of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   accept 84187 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 era only Horde,Druid
   complete 84187 "Anthion's Parting Words" only Horde,Druid -- Bring Wildheart Boots, Wildheart Kilt and Wildheart Spaulders. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84187 "Anthion's Parting Words" npc 16012 @35.0,38.3 map 1454 live only Horde,Druid -- Bring Wildheart Boots, Wildheart Kilt and Wildheart Spaulders. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
@@ -262,25 +298,31 @@ step S3 - 17. Anthion's Parting Words
   turnin 84194 "Anthion's Parting Words" npc 16012 @35.0,38.3 map 1454 live only Horde,Warrior -- Bring Boots of Valor, Legplates of Valor and Spaulders of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   accept 97449 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 era only Alliance,Shaman
   complete 97449 "Anthion's Parting Words" only Alliance,Shaman -- Bring Boots of Elements, Kilt of Elements and Pauldrons of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  turnin 97449 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 era only Alliance,Shaman -- Bring Boots of Elements, Kilt of Elements and Pauldrons of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
+  turnin 97449 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Shaman -- Bring Boots of Elements, Kilt of Elements and Pauldrons of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   accept 97413 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 era only Horde,Paladin
   complete 97413 "Anthion's Parting Words" only Horde,Paladin -- Bring Lightforge Boots, Lightforge Legplates and Lightforge Spaulders. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 97413 "Anthion's Parting Words" npc 16012 @35.0,38.3 map 1454 live only Horde,Paladin -- Bring Lightforge Boots, Lightforge Legplates and Lightforge Spaulders. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
 
 step S4 - 18. Bodley's Unfortunate Fate
+  zone map 1428
   tip Travel to Blackrock Mountain, outside the Blackrock Spire portal. Use the Ghost Revealer to see Bodley. Stage 4 is included even if your gear plan stops at six pieces.
-  accept 8960 "Bodley's Unfortunate Fate" npc 16013 @43.5,52.6 map 1455 era only Alliance
+  accept 8960 "Bodley's Unfortunate Fate" npc 16013 @43.5,52.6 map 1455 live only Alliance
   turnin 8960 "Bodley's Unfortunate Fate" @32.3,25.8 map 1428 era only Alliance
   accept 9032 "Bodley's Unfortunate Fate" npc 16012 @35.0,38.3 map 1454 live only Horde
   turnin 9032 "Bodley's Unfortunate Fate" @32.3,25.8 map 1428 era only Horde
 
 step S4 - 19. Three Kings of Flame
-  tip Loot Incendicite from Lord Incendius (BRD) and Ember from Pyroguard Emberseer (UBRS). Bring a group to the Forgotten Brazier inside the cave in Burning Steppes near 72.6,68.8; click it to summon Executor Asharell and loot his Ash. Buy Hallowed Brazier from an Argent Dawn quartermaster (Honored; reported price 120g). No Twilight Cultist set is needed.
+  zone map 1428
+  tip Loot Incendicite from Lord Incendius (BRD) and Ember from Pyroguard Emberseer (UBRS). Bring a group to the Forgotten Brazier inside the cave in Burning Steppes near 72.6,68.8; click it to summon Executor Asharell and loot his Ash. Buy Hallowed Brazier from an Argent Dawn quartermaster (Honored; 120g at Honored; base price about 133g 33s 33c). No Twilight Cultist set is needed.
   accept 8961 "Three Kings of Flame" @32.3,25.8 map 1428 era
-  complete 8961 "Three Kings of Flame" -- Loot Incendicite from Lord Incendius (BRD) and Ember from Pyroguard Emberseer (UBRS). Bring a group to the Forgotten Brazier inside the cave in Burning Steppes near 72.6,68.8; click it to summon Executor Asharell and loot his Ash. Buy Hallowed Brazier from an Argent Dawn quartermaster (Honored; reported price 120g). No Twilight Cultist set is needed.
+  collect 21987 "Incendicite of Incendius" quest 8961.1 x1 @29.4,38.3 map 1428 live -- Enter BRD and defeat Lord Incendius.
+  collect 21988 "Ember of Emberseer" quest 8961.2 x1 @33,25.2 map 1428 live -- Enter UBRS and defeat Pyroguard Emberseer.
+  collect 22014 "Hallowed Brazier" quest 8961.4 x1 @71.8,50.2 map 1423 live -- Buy from the Argent Dawn quartermaster at Light's Hope Chapel; Honored required.
+  complete 8961 "Three Kings of Flame" @72.5,69.7 map 1428 live -- Loot Incendicite from Lord Incendius (BRD) and Ember from Pyroguard Emberseer (UBRS). Bring a group to the Forgotten Brazier inside the cave in Burning Steppes near 72.6,68.8; click it to summon Executor Asharell and loot his Ash. Buy Hallowed Brazier from an Argent Dawn quartermaster (Honored; 120g at Honored; base price about 133g 33s 33c). No Twilight Cultist set is needed.
   turnin 8961 "Three Kings of Flame" @32.3,25.8 map 1428 era
 
 step S4 - 20. Components of Importance - accept
+  zone map 1428
   tip Accept the version Bodley actually offers. The variants may differ between players; do not try to accept all four.
   accept 8962 "Components of Importance" @32.3,25.8 map 1428 era either -- Accept: Components of Importance - Druidical Remains
   accept 8963 "Components of Importance" @32.3,25.8 map 1428 era either -- Accept: Components of Importance - Starbreeze Village Relic
@@ -288,17 +330,19 @@ step S4 - 20. Components of Importance - accept
   accept 8965 "Components of Importance" @32.3,25.8 map 1428 era either -- Accept: Components of Importance - Soul Ashes of the Banished
 
 step S4 - 20. Components of Importance - objectives
+  zone map 1424
   tip Follow only the objective matching the quest in your log. Use the Ghost Revealer when returning to Bodley.
-  complete 8962 "Components of Importance" -- Kill Hive'Regal silithid in southeastern Silithus; loot Druidical Remains.
+  collect 22226 "Druidical Remains" quest 8962.1 x1 @49.3,80.1 map 1451 live -- Kill Hive'Regal silithid in southeastern Silithus; loot Druidical Remains.
   turnin 8962 "Components of Importance" @32.3,25.8 map 1428 era -- Return to Bodley - Druidical Remains
-  complete 8963 "Components of Importance" -- Kill Frostmaul Giants/Preservers in Frostwhisper Gorge, southern Winterspring; loot the relic.
+  collect 22227 "Starbreeze Village Relic" quest 8963.1 x1 @65.7,69.3 map 1452 live -- Kill Frostmaul Giants/Preservers in Frostwhisper Gorge, southern Winterspring; loot the relic.
   turnin 8963 "Components of Importance" @32.3,25.8 map 1428 era -- Return to Bodley - Starbreeze Village Relic
-  complete 8964 "Components of Importance" -- Kill Scarlet Praetorians at Tyr's Hand, Eastern Plaguelands; loot the sword.
+  collect 22228 "Brilliant Sword of Zealotry" quest 8964.1 x1 @78,72.3 map 1423 live -- Kill Scarlet Praetorians at Tyr's Hand, Eastern Plaguelands; loot the sword.
   turnin 8964 "Components of Importance" @32.3,25.8 map 1428 era -- Return to Bodley - Brilliant Sword of Zealotry
-  complete 8965 "Components of Importance" -- Kill undead on Purgation Isle in southern Hillsbrad Foothills; loot Soul Ashes.
+  collect 22229 "Soul Ashes of the Banished" quest 8965.1 x1 @19.1,80.6 map 1424 live -- Kill undead on Purgation Isle in southern Hillsbrad Foothills; loot Soul Ashes.
   turnin 8965 "Components of Importance" @32.3,25.8 map 1428 era -- Return to Bodley - Soul Ashes of the Banished
 
 step S4 - 21. The Left Piece of Lord Valthalak's Amulet - accept
+  zone map 1428
   tip Accept the version Bodley actually offers. The variants may differ between players; do not try to accept all four.
   accept 8966 "The Left Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era either -- Accept: The Left Piece of Lord Valthalak's Amulet - Mor Grayhoof - LBRS
   accept 8967 "The Left Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era either -- Accept: The Left Piece of Lord Valthalak's Amulet - Isalien - Dire Maul East
@@ -306,23 +350,26 @@ step S4 - 21. The Left Piece of Lord Valthalak's Amulet - accept
   accept 8969 "The Left Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era either -- Accept: The Left Piece of Lord Valthalak's Amulet - Kormok - Scholomance
 
 step S4 - 21. The Left Piece of Lord Valthalak's Amulet - objectives
+  zone map 1428
   tip Follow only the objective matching the quest in your log. Use the Ghost Revealer when returning to Bodley.
-  complete 8966 "The Left Piece of Lord Valthalak's Amulet" -- Clear War Master Voone's room in Lower Blackrock Spire; use Brazier of Beckoning, defeat Mor Grayhoof and loot the amulet piece.
+  complete 8966 "The Left Piece of Lord Valthalak's Amulet" @33,25.2 map 1428 live -- Clear War Master Voone's room in Lower Blackrock Spire; use Brazier of Beckoning, defeat Mor Grayhoof and loot the amulet piece.
   turnin 8966 "The Left Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era -- Return to Bodley - Mor Grayhoof - LBRS
-  complete 8967 "The Left Piece of Lord Valthalak's Amulet" -- Clear Alzzin the Wildshaper's room in Dire Maul East; summon Isalien with the brazier, defeat her and loot the amulet piece.
+  complete 8967 "The Left Piece of Lord Valthalak's Amulet" @64.9,29.4 map 1444 live -- Clear Alzzin the Wildshaper's room in Dire Maul East; summon Isalien with the brazier, defeat her and loot the amulet piece.
   turnin 8967 "The Left Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era -- Return to Bodley - Isalien - Dire Maul East
-  complete 8968 "The Left Piece of Lord Valthalak's Amulet" -- Clear Balnazzar's room, use the brazier to summon Jarien and Sothos, kill both and loot the amulet piece.
+  complete 8968 "The Left Piece of Lord Valthalak's Amulet" @26.1,11.3 map 1423 live -- Clear Balnazzar's room, use the brazier to summon Jarien and Sothos, kill both and loot the amulet piece.
   turnin 8968 "The Left Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era -- Return to Bodley - Jarien and Sothos - Stratholme Living
-  complete 8969 "The Left Piece of Lord Valthalak's Amulet" -- Clear Ras Frostwhisper's room, summon Kormok with the brazier, kill him and loot the amulet piece.
+  complete 8969 "The Left Piece of Lord Valthalak's Amulet" @69.7,73.2 map 1422 live -- Clear Ras Frostwhisper's room, summon Kormok with the brazier, kill him and loot the amulet piece.
   turnin 8969 "The Left Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era -- Return to Bodley - Kormok - Scholomance
 
 step S4 - 22. I See Alcaz Island In Your Future...
+  zone map 1445
   tip Travel to Alcaz Island northeast of Theramore in Dustwallow Marsh. Bring a small group to kill elite Strashaz naga and gather 20 Bloodkelp.
   accept 8970 "I See Alcaz Island In Your Future..." @32.3,25.8 map 1428 era
-  complete 8970 "I See Alcaz Island In Your Future..." -- Travel to Alcaz Island northeast of Theramore in Dustwallow Marsh. Bring a small group to kill elite Strashaz naga and gather 20 Bloodkelp.
+  collect 22094 "Bloodkelp" quest 8970.1 x20 @75.1,15 map 1445 live -- Gather from baskets and Strashaz naga; bring help for elites.
   turnin 8970 "I See Alcaz Island In Your Future..." @32.3,25.8 map 1428 era
 
 step S4 - 23. More Components of Importance - accept
+  zone map 1428
   tip Accept the version Bodley actually offers. The variants may differ between players; do not try to accept all four.
   accept 8985 "More Components of Importance" @32.3,25.8 map 1428 era either -- Accept: More Components of Importance - Starbreeze Village Relic
   accept 8986 "More Components of Importance" @32.3,25.8 map 1428 era either -- Accept: More Components of Importance - Druidical Remains
@@ -330,17 +377,19 @@ step S4 - 23. More Components of Importance - accept
   accept 8988 "More Components of Importance" @32.3,25.8 map 1428 era either -- Accept: More Components of Importance - Soul Ashes of the Banished
 
 step S4 - 23. More Components of Importance - objectives
+  zone map 1428
   tip Follow only the objective matching the quest in your log. Use the Ghost Revealer when returning to Bodley.
-  complete 8985 "More Components of Importance" -- Kill Frostmaul Giants/Preservers in Frostwhisper Gorge, southern Winterspring; loot the relic.
+  collect 22227 "Starbreeze Village Relic" quest 8985.1 x1 @65.7,69.3 map 1452 live -- Kill Frostmaul Giants/Preservers in Frostwhisper Gorge, southern Winterspring; loot the relic.
   turnin 8985 "More Components of Importance" @32.3,25.8 map 1428 era -- Return to Bodley - Starbreeze Village Relic
-  complete 8986 "More Components of Importance" -- Kill Hive'Regal silithid in southeastern Silithus; loot Druidical Remains.
+  collect 22226 "Druidical Remains" quest 8986.1 x1 @49.3,80.1 map 1451 live -- Kill Hive'Regal silithid in southeastern Silithus; loot Druidical Remains.
   turnin 8986 "More Components of Importance" @32.3,25.8 map 1428 era -- Return to Bodley - Druidical Remains
-  complete 8987 "More Components of Importance" -- Kill Scarlet Praetorians at Tyr's Hand, Eastern Plaguelands; loot the sword.
+  collect 22228 "Brilliant Sword of Zealotry" quest 8987.1 x1 @78,72.3 map 1423 live -- Kill Scarlet Praetorians at Tyr's Hand, Eastern Plaguelands; loot the sword.
   turnin 8987 "More Components of Importance" @32.3,25.8 map 1428 era -- Return to Bodley - Brilliant Sword of Zealotry
-  complete 8988 "More Components of Importance" -- Kill undead on Purgation Isle in southern Hillsbrad Foothills; loot Soul Ashes.
+  collect 22229 "Soul Ashes of the Banished" quest 8988.1 x1 @19.1,80.6 map 1424 live -- Kill undead on Purgation Isle in southern Hillsbrad Foothills; loot Soul Ashes.
   turnin 8988 "More Components of Importance" @32.3,25.8 map 1428 era -- Return to Bodley - Soul Ashes of the Banished
 
 step S4 - 24. The Right Piece of Lord Valthalak's Amulet - accept
+  zone map 1428
   tip Accept the version Bodley actually offers. The variants may differ between players; do not try to accept all four.
   accept 8989 "The Right Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era either -- Accept: The Right Piece of Lord Valthalak's Amulet - Mor Grayhoof - LBRS
   accept 8990 "The Right Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era either -- Accept: The Right Piece of Lord Valthalak's Amulet - Isalien - Dire Maul East
@@ -348,66 +397,73 @@ step S4 - 24. The Right Piece of Lord Valthalak's Amulet - accept
   accept 8992 "The Right Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era either -- Accept: The Right Piece of Lord Valthalak's Amulet - Kormok - Scholomance
 
 step S4 - 24. The Right Piece of Lord Valthalak's Amulet - objectives
+  zone map 1422
   tip Follow only the objective matching the quest in your log. Use the Ghost Revealer when returning to Bodley.
-  complete 8989 "The Right Piece of Lord Valthalak's Amulet" -- Clear War Master Voone's room in Lower Blackrock Spire; use Brazier of Beckoning, defeat Mor Grayhoof and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley.
+  complete 8989 "The Right Piece of Lord Valthalak's Amulet" @33,25.2 map 1428 live -- Clear War Master Voone's room in Lower Blackrock Spire; use Brazier of Beckoning, defeat Mor Grayhoof and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley.
   turnin 8989 "The Right Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era -- Return to Bodley - Mor Grayhoof - LBRS
-  complete 8990 "The Right Piece of Lord Valthalak's Amulet" -- Clear Alzzin the Wildshaper's room in Dire Maul East; summon Isalien with the brazier, defeat her and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley.
+  complete 8990 "The Right Piece of Lord Valthalak's Amulet" @64.9,29.4 map 1444 live -- Clear Alzzin the Wildshaper's room in Dire Maul East; summon Isalien with the brazier, defeat her and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley.
   turnin 8990 "The Right Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era -- Return to Bodley - Isalien - Dire Maul East
-  complete 8991 "The Right Piece of Lord Valthalak's Amulet" -- Clear Balnazzar's room, use the brazier to summon Jarien and Sothos, kill both and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley.
+  complete 8991 "The Right Piece of Lord Valthalak's Amulet" @26.1,11.3 map 1423 live -- Clear Balnazzar's room, use the brazier to summon Jarien and Sothos, kill both and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley.
   turnin 8991 "The Right Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era -- Return to Bodley - Jarien and Sothos - Stratholme Living
-  complete 8992 "The Right Piece of Lord Valthalak's Amulet" -- Clear Ras Frostwhisper's room, summon Kormok with the brazier, kill him and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley.
+  complete 8992 "The Right Piece of Lord Valthalak's Amulet" @69.7,73.2 map 1422 live -- Clear Ras Frostwhisper's room, summon Kormok with the brazier, kill him and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley.
   turnin 8992 "The Right Piece of Lord Valthalak's Amulet" @32.3,25.8 map 1428 era -- Return to Bodley - Kormok - Scholomance
 
 step S4 - 25. Final Preparations
+  zone map 1428
   tip Gather 40 Blackrock Bracers from Blackrock orcs in LBRS or UBRS and 1 Flask of Supreme Power (AH or Alchemy). Bring both to Bodley.
   accept 8994 "Final Preparations" @32.3,25.8 map 1428 era
-  complete 8994 "Final Preparations" -- Gather 40 Blackrock Bracers from Blackrock orcs in LBRS or UBRS and 1 Flask of Supreme Power (AH or Alchemy). Bring both to Bodley.
+  collect 22138 "Blackrock Bracer" quest 8994.1 x40 @33,25.2 map 1428 live -- Farm orcs inside LBRS/UBRS; the pin is the entrance.
+  complete 8994 "Final Preparations" @33,25.2 map 1428 live -- Gather 40 Blackrock Bracers from Blackrock orcs in LBRS or UBRS and 1 Flask of Supreme Power (AH or Alchemy). Bring both to Bodley.
   turnin 8994 "Final Preparations" @32.3,25.8 map 1428 era
 
 step S4 - 26. Mea Culpa, Lord Valthalak
+  zone map 1428
   tip Form an UBRS group (10-player dungeon). Clear The Beast's room and use the Brazier of Beckoning to summon Lord Valthalak. Spread from other players and prioritize Spectral Assassins; healers should prepare for group damage. After victory use Lord Valthalak's Amulet on the corpse, then speak to his spirit.
   accept 8995 "Mea Culpa, Lord Valthalak" @32.3,25.8 map 1428 era
-  complete 8995 "Mea Culpa, Lord Valthalak" -- Form an UBRS group (10-player dungeon). Clear The Beast's room and use the Brazier of Beckoning to summon Lord Valthalak. Spread from other players and prioritize Spectral Assassins; healers should prepare for group damage. After victory use Lord Valthalak's Amulet on the corpse, then speak to his spirit.
+  complete 8995 "Mea Culpa, Lord Valthalak" @33,25.2 map 1428 live -- Form an UBRS group (10-player dungeon). Clear The Beast's room and use the Brazier of Beckoning to summon Lord Valthalak. Spread from other players and prioritize Spectral Assassins; healers should prepare for group damage. After victory use Lord Valthalak's Amulet on the corpse, then speak to his spirit.
   turnin 8995 "Mea Culpa, Lord Valthalak"
 
 step S4 - 27. Return to Bodley
+  zone map 1428
   tip Accept from Valthalak's spirit before leaving UBRS. Report to Bodley using the Ghost Revealer; receive the permanent Brazier of Invocation.
   accept 8996 "Return to Bodley"
   turnin 8996 "Return to Bodley" @32.3,25.8 map 1428 era
 
 step S4 - 28. Back to the Beginning
+  zone map 1454
   tip Return to Deliana in Ironforge (Alliance) or Mokvar in Orgrimmar (Horde).
   accept 8997 "Back to the Beginning" @32.3,25.8 map 1428 era only Alliance
-  turnin 8997 "Back to the Beginning" npc 16013 @43.5,52.6 map 1455 era only Alliance
+  turnin 8997 "Back to the Beginning" npc 16013 @43.5,52.6 map 1455 live only Alliance
   accept 8998 "Back to the Beginning" @32.3,25.8 map 1428 era only Horde
   turnin 8998 "Back to the Beginning" npc 16012 @35.0,38.3 map 1454 live only Horde
 
 step S4 - 29. Saving the Best for Last
+  zone map 1455
   tip Exchange your class's Tier 0 helm and chest. Open any reward package and check the Lord Valthalak Laid to Rest Legacy challenge.
-  accept 84195 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Druid
+  accept 84195 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid
   complete 84195 "Saving the Best for Last" only Alliance,Druid -- Bring Wildheart Cowl and Wildheart Vest. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  turnin 84195 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Druid -- Bring Wildheart Cowl and Wildheart Vest. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  accept 84196 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Hunter
+  turnin 84195 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid -- Bring Wildheart Cowl and Wildheart Vest. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
+  accept 84196 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Hunter
   complete 84196 "Saving the Best for Last" only Alliance,Hunter -- Bring Beaststalker's Cap and Beaststalker's Tunic. Upgrade to Beastmaster. Reward selection: choose your Hunter reward. Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  turnin 84196 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Hunter -- Bring Beaststalker's Cap and Beaststalker's Tunic. Upgrade to Beastmaster. Reward selection: choose your Hunter reward. Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  accept 84197 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Mage
+  turnin 84196 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Hunter -- Bring Beaststalker's Cap and Beaststalker's Tunic. Upgrade to Beastmaster. Reward selection: choose your Hunter reward. Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
+  accept 84197 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Mage
   complete 84197 "Saving the Best for Last" only Alliance,Mage -- Bring Magister's Crown and Magister's Robes. Upgrade to Sorcerer. Reward selection: choose your Mage reward. Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  turnin 84197 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Mage -- Bring Magister's Crown and Magister's Robes. Upgrade to Sorcerer. Reward selection: choose your Mage reward. Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  accept 84198 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Paladin
+  turnin 84197 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Mage -- Bring Magister's Crown and Magister's Robes. Upgrade to Sorcerer. Reward selection: choose your Mage reward. Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
+  accept 84198 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Paladin
   complete 84198 "Saving the Best for Last" only Alliance,Paladin -- Bring Lightforge Helm and Lightforge Breastplate. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  turnin 84198 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Paladin -- Bring Lightforge Helm and Lightforge Breastplate. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  accept 84199 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Priest
+  turnin 84198 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Paladin -- Bring Lightforge Helm and Lightforge Breastplate. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
+  accept 84199 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Priest
   complete 84199 "Saving the Best for Last" only Alliance,Priest -- Bring Devout Crown and Devout Robe. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  turnin 84199 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Priest -- Bring Devout Crown and Devout Robe. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  accept 84200 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Rogue
+  turnin 84199 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Priest -- Bring Devout Crown and Devout Robe. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
+  accept 84200 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Rogue
   complete 84200 "Saving the Best for Last" only Alliance,Rogue -- Bring Shadowcraft Cap and Shadowcraft Tunic. Upgrade to Darkmantle. Reward selection: choose your Rogue reward. Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  turnin 84200 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Rogue -- Bring Shadowcraft Cap and Shadowcraft Tunic. Upgrade to Darkmantle. Reward selection: choose your Rogue reward. Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  accept 84201 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warlock
+  turnin 84200 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Rogue -- Bring Shadowcraft Cap and Shadowcraft Tunic. Upgrade to Darkmantle. Reward selection: choose your Rogue reward. Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
+  accept 84201 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warlock
   complete 84201 "Saving the Best for Last" only Alliance,Warlock -- Bring Dreadmist Mask and Dreadmist Robe. Upgrade to Deathmist. Reward selection: choose your Warlock reward. Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  turnin 84201 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warlock -- Bring Dreadmist Mask and Dreadmist Robe. Upgrade to Deathmist. Reward selection: choose your Warlock reward. Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  accept 84202 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warrior
+  turnin 84201 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warlock -- Bring Dreadmist Mask and Dreadmist Robe. Upgrade to Deathmist. Reward selection: choose your Warlock reward. Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
+  accept 84202 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warrior
   complete 84202 "Saving the Best for Last" only Alliance,Warrior -- Bring Helm of Valor and Breastplate of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  turnin 84202 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Warrior -- Bring Helm of Valor and Breastplate of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
+  turnin 84202 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warrior -- Bring Helm of Valor and Breastplate of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
   accept 84203 "Saving the Best for Last" npc 16012 @35.0,38.3 map 1454 live only Horde,Druid
   complete 84203 "Saving the Best for Last" only Horde,Druid -- Bring Wildheart Cowl and Wildheart Vest. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
   turnin 84203 "Saving the Best for Last" npc 16012 @35.0,38.3 map 1454 live only Horde,Druid -- Bring Wildheart Cowl and Wildheart Vest. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
@@ -432,9 +488,9 @@ step S4 - 29. Saving the Best for Last
   accept 84210 "Saving the Best for Last" npc 16012 @35.0,38.3 map 1454 live only Horde,Warrior
   complete 84210 "Saving the Best for Last" only Horde,Warrior -- Bring Helm of Valor and Breastplate of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
   turnin 84210 "Saving the Best for Last" npc 16012 @35.0,38.3 map 1454 live only Horde,Warrior -- Bring Helm of Valor and Breastplate of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  accept 97450 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Shaman
+  accept 97450 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Shaman
   complete 97450 "Saving the Best for Last" only Alliance,Shaman -- Bring Coif of Elements and Vest of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
-  turnin 97450 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 era only Alliance,Shaman -- Bring Coif of Elements and Vest of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
+  turnin 97450 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Shaman -- Bring Coif of Elements and Vest of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
   accept 97414 "Saving the Best for Last" npc 16012 @35.0,38.3 map 1454 live only Horde,Paladin
   complete 97414 "Saving the Best for Last" only Horde,Paladin -- Bring Lightforge Helm and Lightforge Breastplate. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
   turnin 97414 "Saving the Best for Last" npc 16012 @35.0,38.3 map 1454 live only Horde,Paladin -- Bring Lightforge Helm and Lightforge Breastplate. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).

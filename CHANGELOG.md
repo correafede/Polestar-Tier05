@@ -1,0 +1,37 @@
+# v1.0.1 — Navigation and build-warning cleanup
+
+- Preserve guide ID `tier05/tier-05`, all 33 step titles, and all 72 class/faction exchange quest IDs.
+- Declare the zones visited by the route. Explicit goal maps remain for cross-zone and faction-specific destinations.
+- Add quest-objective collection goals and explicit farm/delivery/entrance points for all 32 previously flagged completion lines. Add further dungeon approach points where documented.
+- Separate the three ectoplasm objectives; add Magma Lord Bokk, the component farms, Bloodkelp, and Blackrock Bracers.
+- Keep the confirmed Forever Vi'el position (58.9, 78.4) and specify NPC 16015.
+- Keep `either` for the mutually exclusive Bodley alternatives, whose downstream objectives apply only to the chosen quest (Polestar pack format 11).
+- Three Kings of Flame: use the live Forever Executor Asharell location, not the stale Duke of Cynders objective; use generic completion for the changed third objective until Polestar's data catches up.
+
+## Validation and remaining work
+
+Source-level checks: 33 steps and all accept/turn-in quest IDs retained; every explicit waypoint map is declared somewhere in the guide; all 32 original no-place warnings have a targeted edit. These checks do not replace the official compiler. Some points are dungeon approaches rather than indoor boss coordinates; travel routing is determined by Polestar and still requires an in-game test.
+
+The 168 missing-data warnings refer to 56 distinct quest IDs. The compiler's missing record is not proof of a wrong ID. Public ForeverDB records corroborate some class exchanges, including 84147, 84151, 84153, 84154, 84163, 84171, 84179, 84187, 84195, 84203, 84176, 84208, 97447, 97448 and 97450. The entire class/faction mapping still needs independent verification or in-game reports. No unverified ID has been substituted. Keep the release unlisted pending review of the v1.0.1 compiler report.
+
+Sources (game facts, paraphrased):
+- https://polestar.guide/docs/authors/guide-format
+- https://foreverquestlog.com/quests/8921/
+- https://foreverquestlog.com/quests/8924/
+- https://foreverquestlog.com/quests/8925/
+- https://foreverquestlog.com/quests/8949/
+- https://foreverquestlog.com/quests/8961/
+- https://foreverquestlog.com/quests/8962/
+- https://foreverquestlog.com/quests/8963/
+- https://foreverquestlog.com/quests/8964/
+- https://foreverquestlog.com/quests/8965/
+- https://foreverquestlog.com/quests/8970/
+- https://foreverquestlog.com/quests/8994/
+- https://www.zockify.com/forever/tier-0-5/
+- https://azeroth.wiki/forever/map/silithus/stonelash-scorpid
+- https://azeroth.wiki/forever/map/winterspring/vi-el
+- https://bindonforever.com/npc/270451
+- https://www.foreverdb.app/en/forever/quests/84147/an-earnest-proposition
+- https://www.foreverdb.app/en/forever/quests/84163/just-compensation
+- https://questing.wiki/wow-forever/dungeons/scholomance/
+- https://questing.wiki/wow-forever/dungeons/blackrock-depths/
