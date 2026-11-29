@@ -4,7 +4,7 @@ By **JazzInMyPants**. A Polestar community guide for the complete Dungeon Set 2 
 
 ## Status
 
-Version 1.0.0 compiled with no errors and 351 warnings. Version 1.0.1 addresses zone declarations and missing quest-objective navigation points; see [CHANGELOG.md](CHANGELOG.md). The new version is awaiting official compiler validation and full in-game testing. Some Forever-specific quest IDs remain absent from Polestar's reference data. Navigation is handled by Polestar; no guarantee of optimal routing.
+Version 1.0.0 compiled with no errors and 351 warnings. Version 1.0.1 eliminated 183 navigation-related warnings but introduced a compiler error and a related item-objective warning. Version 1.0.2 fixes that objective and awaits official compiler validation and full in-game testing; see [CHANGELOG.md](CHANGELOG.md). Some Forever-specific quest IDs remain absent from Polestar's reference data. Navigation is handled by Polestar; no guarantee of optimal routing.
 
 ## Publish
 

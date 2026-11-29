@@ -1,3 +1,10 @@
+# v1.0.2 — Fel Elemental Rod compiler hotfix
+
+- Replace the invalid `complete ... npc` goal for A Shifty Merchant with `collect 21939 ... quest 8928.1 x1`, keeping the live waypoint.
+- Preserve all quest IDs, class and faction filters and 33 step titles.
+- v1.0.1 compiler report: 1 error, 169 warnings. All 151 zone warnings and 32 previous missing-location warnings disappeared. The two new diagnostics concern the same Fel Elemental Rod goal and are addressed by this patch. The 168 missing quest-data warnings remain unresolved; official recompilation and in-game tests are pending.
+- Spanish localization deferred until the hotfix passes compilation.
+
 # v1.0.1 — Navigation and build-warning cleanup
 
 - Preserve guide ID `tier05/tier-05`, all 33 step titles, and all 72 class/faction exchange quest IDs.

@@ -5,7 +5,7 @@ zone map 1455
 category Dungeons
 folder Dungeon Sets
 author JazzInMyPants
-version 2
+version 3
 coords live
 keywords Tier 0.5, T0.5, Dungeon Set 2, Valthalak, Wildheart, Feralheart, Beaststalker, Beastmaster, Magister, Sorcerer, Lightforge, Soulforge, Devout, Virtuous, Shadowcraft, Darkmantle, Elements, Five Thunders, Dreadmist, Deathmist, Valor, Heroism
 why Complete all four Dungeon Set 2 exchanges for your class and faction; choose the rewards for your specialization.
@@ -121,7 +121,7 @@ step S2 - 06. A Shifty Merchant
   zone map 1452
   tip Buy the Fel Elemental Rod for 40g from Vi'el, an imp inside the first cave at Darkwhisper Gorge, southern Winterspring. If already bought, go straight back to Mux.
   accept 8928 "A Shifty Merchant" npc 16014 @52.5,27.2 map 1446 live
-  complete 8928 "A Shifty Merchant" npc 16015 @58.9,78.4 map 1452 live -- Buy the Fel Elemental Rod for 40g from Vi'el, an imp inside the first cave at Darkwhisper Gorge, southern Winterspring. If already bought, go straight back to Mux.
+  collect 21939 "Fel Elemental Rod" quest 8928.1 x1 @58.9,78.4 map 1452 live -- Buy the Fel Elemental Rod for 40g from Vi'el, an imp inside the first cave at Darkwhisper Gorge, southern Winterspring. If already bought, go straight back to Mux.
   turnin 8928 "A Shifty Merchant" npc 16014 @52.5,27.2 map 1446 live
 
 step S2 - 07. Return to Deliana / Mokvar
