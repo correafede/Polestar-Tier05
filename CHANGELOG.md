@@ -1,3 +1,14 @@
+# v1.0.4 — Correct Forever map coordinate frames
+
+- Correct 26 Anthion Harmon waypoints in Eastern Plaguelands (26.1, 11.3) from Era to live map coordinates, following player feedback and Forever quest data.
+- Correct 44 Bodley waypoints in Burning Steppes (32.3, 25.8) to the live frame, matching the published Forever map location.
+- Point Dead Man's Plea completion to Stratholme's Service Gate (41.5, 17.3), rather than Anthion's position.
+- Point the Jarien and Sothos objectives (8968 and 8991) to the main gate (26.1, 10.4).
+- Keep all quest IDs, 33 steps, class/faction filters, authored text, Spanish catalog and guide ID unchanged. Internal revision 6 supersedes previous test import revision 5.
+- Official compiler and in-game navigation confirmation pending. No changes to the automatic quest acceptance logic.
+
+References: https://questing.wiki/wow-forever/quests/8947/ ; https://foreverdb.net/quests/burning-steppes ; https://wowbocho.com/forever/dungeon/strat-service/ ; https://wowbocho.com/forever/dungeon/strat-main/ ; https://polestar.guide/docs/authors/guide-format
+
 # v1.0.3 — Spanish localization (esMX / esES)
 
 - Added neutral Spanish translations for all 33 step titles, 120 unique instructions/tips, quest and item label fallbacks, and pack metadata (207 catalog entries).
