@@ -57,6 +57,18 @@ def translate(key, names, catalog, normalized):
     english = TOKEN.sub(lambda m: names.get(m[0], m[0]), key)
     draft = catalog.get(key) or catalog.get(english) or normalized.get(norm(english))
     if draft is None:
+        # The expanded notes consist of a previously translated base and an authored
+        # suffix. Resolve both from their English text, retaining native tokens below.
+        for suffix, translated in sorted(catalog.items(), key=lambda pair: -len(pair[0])):
+            if not suffix or not english.endswith(" " + suffix):
+                continue
+            raw_base = english[:-(len(suffix) + 1)]
+            base_key = key[:-(len(suffix) + 1)] if key.endswith(" " + suffix) else ""
+            base = catalog.get(base_key) or catalog.get(raw_base) or normalized.get(norm(raw_base))
+            if base:
+                draft = base + " " + translated
+                break
+    if draft is None:
         return None, "unmatched compiler key"
     required = collections.Counter(TOKEN.findall(key))
     found = collections.Counter(TOKEN.findall(draft))

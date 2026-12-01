@@ -5,15 +5,16 @@ zone map 1455
 category Dungeons
 folder Dungeon Sets
 author JazzInMyPants
-version 8
+version 9
 coords live
 keywords Tier 0.5, T0.5, Dungeon Set 2, Valthalak, Wildheart, Feralheart, Beaststalker, Beastmaster, Magister, Sorcerer, Lightforge, Soulforge, Devout, Virtuous, Shadowcraft, Darkmantle, Elements, Five Thunders, Dreadmist, Deathmist, Valor, Heroism
 why Complete all four Dungeon Set 2 exchanges for your class and faction; choose the rewards for your specialization.
 reward text Complete the four Dungeon Set 2 armor exchanges.
 
 step S1 - 01. An Earnest Proposition
+  label chain-01
   zone map 1455
-  tip Collect your class's Tier 0 wrists and faction samples. Choose your desired specialization before exchanging. Bank duplicate Tier 0 pieces before the hand-in.
+  tip Collect your class's Tier 0 wrists and faction samples. Choose your desired specialization before exchanging. Bank duplicate Tier 0 pieces before the hand-in. The three early armor pieces are tradable before equipping. In the north, dense cat packs are useful; watch for stealth ambushes. In the south, farm spiders or scorpions away from elite patrols.
   accept 84147 "An Earnest Proposition" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid
   collect 21928 "Winterspring Blood Sample" quest 84147.1 x15 @52,15.8 map 1452 live only Alliance,Druid -- Farm samples from local spiders/scorpions or bears/frostsabers, as appropriate for your faction.
   complete 84147 "An Earnest Proposition" @43.5,52.6 map 1455 live only Alliance,Druid -- Accept before farming. Collect 15 Winterspring Blood Samples from bears and frostsabers; bring 20g. Bring Wildheart Bracers. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank).
@@ -86,24 +87,28 @@ step S1 - 01. An Earnest Proposition
   turnin 97411 "An Earnest Proposition" npc 16012 @35.0,38.3 map 1454 live only Horde,Paladin -- Accept before farming. Collect 15 Silithus Venom Samples from spiders and scorpids; bring 20g. Bring Lightforge Bracers. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection).
 
 step S2 - 02. A Supernatural Device
+  when done chain-01
+  label chain-02
   zone map 1446
-  tip Take the sealed container to Mux in Gadgetzan, Tanaris.
+  tip Take the sealed container to Mux in Gadgetzan, Tanaris. This is a delivery quest; no additional farming is required. Keep the quest container until you hand it in.
   accept 8922 "A Supernatural Device" npc 16013 @43.5,52.6 map 1455 live only Alliance
   turnin 8922 "A Supernatural Device" npc 16014 @52.5,27.2 map 1446 live only Alliance
   accept 8923 "A Supernatural Device" npc 16012 @35.0,38.3 map 1454 live only Horde
   turnin 8923 "A Supernatural Device" npc 16014 @52.5,27.2 map 1446 live only Horde
 
 step S2 - 03. The Ectoplasmic Distiller
+  when done chain-02
   zone map 1428
-  tip Gather 25 Volcanic Ash from ash piles in Burning Steppes. Buy/craft 1 Delicate Arcanite Converter, 4 Greater Eternal Essence and 10 Stonescale Oil; bring 40g.
+  tip Gather 25 Volcanic Ash from ash piles in Burning Steppes. Buy/craft 1 Delicate Arcanite Converter, 4 Greater Eternal Essence and 10 Stonescale Oil; bring 40g. The ash is collected from small ground deposits, not from kills. Search other lava pools if the marked area is crowded. Open the reward bag for fuel.
   accept 8921 "The Ectoplasmic Distiller" npc 16014 @52.5,27.2 map 1446 live
   collect 22338 "Volcanic Ash" quest 8921.4 x25 @50.3,35.2 map 1428 live -- Gather ash near lava pools in Burning Steppes.
-  complete 8921 "The Ectoplasmic Distiller" @52.5,27.2 map 1446 live -- Gather 25 Volcanic Ash from ash piles in Burning Steppes. Buy/craft 1 Delicate Arcanite Converter, 4 Greater Eternal Essence and 10 Stonescale Oil; bring 40g.
+  complete 8921 "The Ectoplasmic Distiller" @52.5,27.2 map 1446 live -- Gather 25 Volcanic Ash from ash piles in Burning Steppes. Buy/craft 1 Delicate Arcanite Converter, 4 Greater Eternal Essence and 10 Stonescale Oil; bring 40g. The ash is collected from small ground deposits, not from kills. Search other lava pools if the marked area is crowded. Open the reward bag for fuel.
   turnin 8921 "The Ectoplasmic Distiller" npc 16014 @52.5,27.2 map 1446 live
 
 step S2 - 04. Hunting for Ectoplasm
+  when turnedin 8921
   zone map 1451
-  tip Place the Ectoplasmic Distiller near ghosts and kill within 20 yards. Both you and the dying mob must stay within 20 yards of the device. Each placement uses Goblin Rocket Fuel and lasts about 5 minutes; bring extra fuel beyond the 8 supplied. Stable: ghosts in Eastern Plaguelands; Frozen: ghosts in Winterspring (Lake Kel'Theril); Scorched: Tortured Sentinels/Druids in Silithus. While in Winterspring optionally buy the 40g Fel Elemental Rod from Vi'el (58.9, 78.4); buying before accepting A Shifty Merchant may avoid a reported price increase to 50g.
+  tip Place the Ectoplasmic Distiller near ghosts and kill within 20 yards. Both you and the dying mob must stay within 20 yards of the device. Each placement uses Goblin Rocket Fuel and lasts about 5 minutes; bring extra fuel beyond the 8 supplied. Stable: ghosts in Eastern Plaguelands; Frozen: ghosts in Winterspring (Lake Kel'Theril); Scorched: Tortured Sentinels/Druids in Silithus. While in Winterspring optionally buy the 40g Fel Elemental Rod from Vi'el (58.9, 78.4); buying before accepting A Shifty Merchant may avoid a reported price increase to 50g. Place the device centrally and pull enemies toward it. In the southern village, prepare for insect adds after ghosts die. Buying a future material is optional; do not accept a later quest yet.
   accept 8924 "Hunting for Ectoplasm" npc 16014 @52.5,27.2 map 1446 live
   collect 21937 "Scorched Ectoplasm" quest 8924.1 x12 @60.9,58.4 map 1451 live -- Use the distiller at Southwind Village; kill Tortured Druids and Sentinels.
   collect 21936 "Frozen Ectoplasm" quest 8924.2 x12 @51.2,45.7 map 1452 live -- Use the distiller near the ghosts of Lake Kel'Theril.
@@ -111,30 +116,36 @@ step S2 - 04. Hunting for Ectoplasm
   turnin 8924 "Hunting for Ectoplasm" npc 16014 @52.5,27.2 map 1446 live
 
 step S2 - 05. A Portable Power Source
+  when turnedin 8924
   zone map 1428
-  tip Kill Magma Lord Bokk in the lava west of the Pillar of Ash, Burning Steppes. Loot his Magma Core and return to Mux.
+  tip Kill Magma Lord Bokk in the lava west of the Pillar of Ash, Burning Steppes. Loot his Magma Core and return to Mux. Pull the elemental away from the elite dragon patrol and avoid being knocked into nearby enemies. The marked spot is a search area, not a fixed spawn.
   accept 8925 "A Portable Power Source" npc 16014 @52.5,27.2 map 1446 live
   collect 21938 "Magma Core" quest 8925.1 x1 @35.4,57.8 map 1428 live -- Kill Magma Lord Bokk (NPC 16043) and loot the core.
   turnin 8925 "A Portable Power Source" npc 16014 @52.5,27.2 map 1446 live
 
 step S2 - 06. A Shifty Merchant
+  when turnedin 8925
   zone map 1452
-  tip Buy the Fel Elemental Rod from Vi'el (budget 40-50g), an imp inside the first cave at Darkwhisper Gorge, southern Winterspring, or buy it at the Auction House. If already bought, go straight back to Mux.
+  tip Buy the Fel Elemental Rod from Vi'el (budget 40-50g), an imp inside the first cave at Darkwhisper Gorge, southern Winterspring, or buy it at the Auction House. If already bought, go straight back to Mux. Avoid fighting the surrounding elites when possible. Check your bags first if you bought the rod during the previous trip.
   accept 8928 "A Shifty Merchant" npc 16014 @52.5,27.2 map 1446 live
-  collect 21939 "Fel Elemental Rod" quest 8928.1 x1 @58.9,78.4 map 1452 live -- Buy the Fel Elemental Rod from Vi'el (budget 40-50g), an imp inside the first cave at Darkwhisper Gorge, southern Winterspring, or buy it at the Auction House. If already bought, go straight back to Mux.
+  collect 21939 "Fel Elemental Rod" quest 8928.1 x1 @58.9,78.4 map 1452 live -- Buy the Fel Elemental Rod from Vi'el (budget 40-50g), an imp inside the first cave at Darkwhisper Gorge, southern Winterspring, or buy it at the Auction House. If already bought, go straight back to Mux. Avoid fighting the surrounding elites when possible. Check your bags first if you bought the rod during the previous trip.
   turnin 8928 "A Shifty Merchant" npc 16014 @52.5,27.2 map 1446 live
 
 step S2 - 07. Return to Deliana / Mokvar
+  when turnedin 8928
+  label chain-07
   zone map 1454
-  tip Return to your faction quest giver with the Extra-Dimensional Ghost Revealer. Keep it for Anthion and Bodley.
+  tip Return to your faction quest giver with the Extra-Dimensional Ghost Revealer. Keep it for Anthion and Bodley. Keep the revealer in your bags: use it whenever a ghost quest giver is invisible. This delivery ends at your own faction's NPC.
   accept 8977 "Return to Deliana" npc 16014 @52.5,27.2 map 1446 live only Alliance
   turnin 8977 "Return to Deliana" npc 16013 @43.5,52.6 map 1455 live only Alliance
   accept 8978 "Return to Mokvar" npc 16014 @52.5,27.2 map 1446 live only Horde
   turnin 8978 "Return to Mokvar" npc 16012 @35.0,38.3 map 1454 live only Horde
 
 step S2 - 08. Just Compensation
+  when done chain-07
+  label chain-08
   zone map 1455
-  tip Exchange your class's Tier 0 belt and gloves; bank duplicate pieces first and open any reward package.
+  tip Exchange your class's Tier 0 belt and gloves; bank duplicate pieces first and open any reward package. Both original pieces can be purchased if you have not farmed them. Verify the reward variant before handing over your armor.
   accept 84163 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid
   complete 84163 "Just Compensation" only Alliance,Druid -- Bring Wildheart Belt and Wildheart Gloves. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered.
   turnin 84163 "Just Compensation" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid -- Bring Wildheart Belt and Wildheart Gloves. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered.
@@ -191,64 +202,75 @@ step S2 - 08. Just Compensation
   turnin 97412 "Just Compensation" npc 16012 @35.0,38.3 map 1454 live only Horde,Paladin -- Bring Lightforge Belt and Lightforge Gauntlets. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered.
 
 step S3 - 09. In Search of Anthion
+  when done chain-08
+  label chain-09
   zone map 1423
-  tip At the main (Living) Stratholme entrance in Eastern Plaguelands, use the Extra-Dimensional Ghost Revealer to see Anthion.
+  tip At the main (Living) Stratholme entrance in Eastern Plaguelands, use the Extra-Dimensional Ghost Revealer to see Anthion. Look on the bridge outside the main gate, not inside the dungeon or at the service entrance. Use the revealed ghost and the game's quest marker if the waypoint disagrees.
   accept 8929 "In Search of Anthion" npc 16013 @43.5,52.6 map 1455 live only Alliance
   turnin 8929 "In Search of Anthion" npc 16016 @26.1,11.3 map 1423 live only Alliance
   accept 8930 "In Search of Anthion" npc 16012 @35.0,38.3 map 1454 live only Horde
   turnin 8930 "In Search of Anthion" npc 16016 @26.1,11.3 map 1423 live only Horde
 
 step S3 - 10. Dead Man's Plea
+  when done chain-09
   zone map 1423
-  tip Form a 5-player group and enter Stratholme Undead via the service entrance. The 45-minute event starts at the second service gate, not when accepting the quest. Arrange Key to the City access before entering. Defeat Baron Rivendare in time to rescue Ysida; speak to her before leaving.
+  tip Form a 5-player group and enter Stratholme Undead via the service entrance. The 45-minute event starts at the second service gate, not when accepting the quest. Arrange Key to the City access before entering. Start the fight with Baron Rivendare before the 45-minute timer expires, then defeat him and speak to rescued Ysida. Engage the final boss before the timer expires; the kill can finish afterward if you do not wipe. Skip unnecessary packs, agree on loot rules and minimize downtime.
   accept 8945 "Dead Man's Plea" npc 16016 @26.1,11.3 map 1423 live
-  complete 8945 "Dead Man's Plea" @48.3,21.8 map 1423 live group 5 -- Form a 5-player group and enter Stratholme Undead via the service entrance. The 45-minute event starts at the second service gate, not when accepting the quest. Arrange Key to the City access before entering. Defeat Baron Rivendare in time to rescue Ysida; speak to her before leaving.
+  complete 8945 "Dead Man's Plea" @48.3,21.8 map 1423 live -- Form a 5-player group and enter Stratholme Undead via the service entrance. The 45-minute event starts at the second service gate, not when accepting the quest. Arrange Key to the City access before entering. Start the fight with Baron Rivendare before the 45-minute timer expires, then defeat him and speak to rescued Ysida. Engage the final boss before the timer expires; the kill can finish afterward if you do not wipe. Skip unnecessary packs, agree on loot rules and minimize downtime.
   turnin 8945 "Dead Man's Plea" npc 16031
 
 step S3 - 11. Proof of Life
+  when turnedin 8945
   zone map 1423
-  tip Accept from rescued Ysida and return to Anthion outside the main entrance. Use the Ghost Revealer.
+  tip Accept from rescued Ysida and return to Anthion outside the main entrance. Use the Ghost Revealer. Do not leave the instance without accepting the follow-up and obtaining the locket. Return to the ghost on the outdoor bridge.
   accept 8946 "Proof of Life" npc 16031
   turnin 8946 "Proof of Life" npc 16016 @26.1,11.3 map 1423 live
 
 step S3 - 12. Anthion's Strange Request
+  when turnedin 8946
   zone map 1423
-  tip Buy or craft 3 Dark Iron Bars, 20 Enchanted Leather, 3 Mooncloth and 4 Cured Rugged Hides. Bring them to Anthion.
+  tip Buy or craft 3 Dark Iron Bars, 20 Enchanted Leather, 3 Mooncloth and 4 Cured Rugged Hides. Bring them to Anthion. All four materials can be bought or crafted before accepting. If the quest log is ready for turn-in, go directly to the ghost; no dungeon farming is needed for this step.
   accept 8947 "Anthion's Strange Request" npc 16016 @26.1,11.3 map 1423 live
-  complete 8947 "Anthion's Strange Request" @26.1,11.3 map 1423 live -- Buy or craft 3 Dark Iron Bars, 20 Enchanted Leather, 3 Mooncloth and 4 Cured Rugged Hides. Bring them to Anthion.
+  complete 8947 "Anthion's Strange Request" @26.1,11.3 map 1423 live -- Buy or craft 3 Dark Iron Bars, 20 Enchanted Leather, 3 Mooncloth and 4 Cured Rugged Hides. Bring them to Anthion. All four materials can be bought or crafted before accepting. If the quest log is ready for turn-in, go directly to the ghost; no dungeon farming is needed for this step.
   turnin 8947 "Anthion's Strange Request" npc 16016 @26.1,11.3 map 1423 live
 
 step S3 - 13. Anthion's Old Friend
+  when turnedin 8947
   zone map 1444
-  tip Go to the Dire Maul library (Athenaeum) in Feralas, accessible through North or West. Arrange Crescent Key access and bring 4 Dark Runes and 8 Large Brilliant Shards before traveling; find Falrin Treeshaper.
+  tip Go to the Dire Maul library (Athenaeum) in Feralas, accessible through North or West. Arrange Crescent Key access and bring 4 Dark Runes and 8 Large Brilliant Shards before traveling; find Falrin Treeshaper. If nobody has the key, obtain it by following the imp in the eastern wing. Bring the next crafting materials to avoid a second visit; do not try to take the next quest before this delivery.
   accept 8948 "Anthion's Old Friend" npc 16016 @26.1,11.3 map 1423 live
   turnin 8948 "Anthion's Old Friend" npc 16032
 
 step S3 - 14. Falrin's Vendetta
+  when turnedin 8948
   zone map 1444
-  tip Loot 25 Ogre Warbeads from ogres inside Dire Maul North or Blackrock Spire. Return to Falrin in the library.
+  tip Loot 25 Ogre Warbeads from ogres inside Dire Maul North or Blackrock Spire. Return to Falrin in the library. Prefer a full northern-wing run with extra ogre packs rather than a fast tribute route. Player reports favor it over the outdoor farm; check whether everyone in the group can loot each drop.
   accept 8949 "Falrin's Vendetta" npc 16032
   collect 21982 "Ogre Warbeads" quest 8949.1 x25 @58.9,41.5 map 1444 live -- Waypoint is the Dire Maul approach; farm ogres inside Dire Maul North or Blackrock Spire, then return to Falrin.
   turnin 8949 "Falrin's Vendetta" npc 16032
 
 step S3 - 15. The Instigator's Enchantment
+  when turnedin 8949
   zone map 1444
-  tip Collect Jeering Spectre's Essence from ghosts in Dire Maul West, plus 4 Dark Runes and 8 Large Brilliant Shards.
+  tip Collect Jeering Spectre's Essence from ghosts in Dire Maul West, plus 4 Dark Runes and 8 Large Brilliant Shards. Search the ghost corridors in the western wing; invisible enemies can ambush you. Take a group if solo pulls are difficult. The two crafting materials can be purchased before entering.
   accept 8950 "The Instigator's Enchantment" npc 16032
-  collect 22224 "Jeering Spectre's Essence" quest 8950 x1 @58.9,41.5 map 1444 live -- Collect Jeering Spectre's Essence from ghosts in Dire Maul West, plus 4 Dark Runes and 8 Large Brilliant Shards.
-  complete 8950 "The Instigator's Enchantment" @58.9,41.5 map 1444 live -- Collect Jeering Spectre's Essence from ghosts in Dire Maul West, plus 4 Dark Runes and 8 Large Brilliant Shards.
+  collect 22224 "Jeering Spectre's Essence" quest 8950 x1 @58.9,41.5 map 1444 live -- Collect Jeering Spectre's Essence from ghosts in Dire Maul West, plus 4 Dark Runes and 8 Large Brilliant Shards. Search the ghost corridors in the western wing; invisible enemies can ambush you. Take a group if solo pulls are difficult. The two crafting materials can be purchased before entering.
+  complete 8950 "The Instigator's Enchantment" @58.9,41.5 map 1444 live -- Collect Jeering Spectre's Essence from ghosts in Dire Maul West, plus 4 Dark Runes and 8 Large Brilliant Shards. Search the ghost corridors in the western wing; invisible enemies can ambush you. Take a group if solo pulls are difficult. The two crafting materials can be purchased before entering.
   turnin 8950 "The Instigator's Enchantment" npc 16032
 
 step S3 - 16. The Challenge
+  when turnedin 8950
   zone map 1428
-  tip Take the Banner of Provocation into Blackrock Depths with a 5-player group. Place the banner in the Ring of Law before High Justice Grimstone appears; do not trigger the normal arena event. Kill Theldren and his team; loot the Top Piece of Lord Valthalak's Amulet. Return to Anthion.
+  tip Take the Banner of Provocation into Blackrock Depths with a 5-player group. Place the banner in the Ring of Law before High Justice Grimstone appears; do not trigger the normal arena event. Kill Theldren and his team; loot the Top Piece of Lord Valthalak's Amulet. Return to Anthion. Agree on crowd control, interrupts and a kill order before starting. The banner must be placed before the normal arena event starts; avoid the central grate until the summoner is ready.
   accept 9015 "The Challenge" npc 16032
-  complete 9015 "The Challenge" @29.4,38.3 map 1428 live group 5 -- Take the Banner of Provocation into Blackrock Depths with a 5-player group. Place the banner in the Ring of Law before High Justice Grimstone appears; do not trigger the normal arena event. Kill Theldren and his team; loot the Top Piece of Lord Valthalak's Amulet. Return to Anthion.
+  complete 9015 "The Challenge" @29.4,38.3 map 1428 live -- Take the Banner of Provocation into Blackrock Depths with a 5-player group. Place the banner in the Ring of Law before High Justice Grimstone appears; do not trigger the normal arena event. Kill Theldren and his team; loot the Top Piece of Lord Valthalak's Amulet. Return to Anthion. Agree on crowd control, interrupts and a kill order before starting. The banner must be placed before the normal arena event starts; avoid the central grate until the summoner is ready.
   turnin 9015 "The Challenge" npc 16016 @26.1,11.3 map 1423 live
 
 step S3 - 17. Anthion's Parting Words
+  when turnedin 9015
+  label chain-17
   zone map 1423
-  tip Exchange your class's Tier 0 boots, legs and shoulders; bank duplicate pieces first and open any reward package.
+  tip Exchange your class's Tier 0 boots, legs and shoulders; bank duplicate pieces first and open any reward package. The quest begins at the ghost and ends at your faction's capital. Bring all three original pieces and check your specialization choice.
   accept 84179 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Alliance,Druid
   complete 84179 "Anthion's Parting Words" only Alliance,Druid -- Bring Wildheart Boots, Wildheart Kilt and Wildheart Spaulders. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84179 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid -- Bring Wildheart Boots, Wildheart Kilt and Wildheart Spaulders. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
@@ -305,34 +327,39 @@ step S3 - 17. Anthion's Parting Words
   turnin 97413 "Anthion's Parting Words" npc 16012 @35.0,38.3 map 1454 live only Horde,Paladin -- Bring Lightforge Boots, Lightforge Legplates and Lightforge Spaulders. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
 
 step S4 - 18. Bodley's Unfortunate Fate
+  when done chain-17
+  label chain-18
   zone map 1428
-  tip Travel to Blackrock Mountain, outside the Blackrock Spire portal. Use the Ghost Revealer to see Bodley. Stage 4 is included even if your gear plan stops at six pieces.
+  tip Travel to Blackrock Mountain, outside the Blackrock Spire portal. Use the Ghost Revealer to see Bodley. Stage 4 is included even if your gear plan stops at six pieces. The ghost is on the ledge outside the spire instance portal, not at the outdoor mountain entrance. Keep the revealer available and follow the interior approach.
   accept 8960 "Bodley's Unfortunate Fate" npc 16013 @43.5,52.6 map 1455 live only Alliance
   turnin 8960 "Bodley's Unfortunate Fate" npc 16033 @32.3,25.8 map 1428 live only Alliance
   accept 9032 "Bodley's Unfortunate Fate" npc 16012 @35.0,38.3 map 1454 live only Horde
   turnin 9032 "Bodley's Unfortunate Fate" npc 16033 @32.3,25.8 map 1428 live only Horde
 
 step S4 - 19. Three Kings of Flame
+  when done chain-18
   zone map 1428
-  tip Loot Incendicite from Lord Incendius (BRD) and Ember from Pyroguard Emberseer (UBRS). Bring a group to the Forgotten Brazier inside the cave in Burning Steppes near 72.6,68.8; click it to summon Executor Asharell and loot his Ash. Buy Hallowed Brazier from an Argent Dawn quartermaster (Honored; 120g at Honored; base price about 133g 33s 33c). No Twilight Cultist set is needed.
+  tip Loot Incendicite from Lord Incendius (BRD) and Ember from Pyroguard Emberseer (UBRS). Bring a group to the Forgotten Brazier inside the cave in Burning Steppes near 72.6,68.8; click it to summon Executor Asharell and loot his Ash. Buy Hallowed Brazier from an Argent Dawn quartermaster (Honored; 120g at Honored; base price about 133g 33s 33c). No Twilight Cultist set is needed. For the outdoor summon, one group member activates the brazier; bring a healer. The previous Silithus summon is not part of Forever. Check reputation and vendor price before the trip.
   accept 8961 "Three Kings of Flame" npc 16033 @32.3,25.8 map 1428 live
   collect 21987 "Incendicite of Incendius" quest 8961.1 x1 @29.4,38.3 map 1428 live -- Enter BRD and defeat Lord Incendius.
   collect 21988 "Ember of Emberseer" quest 8961.2 x1 @33,25.2 map 1428 live -- Enter UBRS and defeat Pyroguard Emberseer.
   collect 22014 "Hallowed Brazier" quest 8961.4 x1 @71.8,50.2 map 1423 live -- Buy from the Argent Dawn quartermaster at Light's Hope Chapel; Honored required.
-  complete 8961 "Three Kings of Flame" @72.5,69.7 map 1428 live group 5 -- Loot Incendicite from Lord Incendius (BRD) and Ember from Pyroguard Emberseer (UBRS). Bring a group to the Forgotten Brazier inside the cave in Burning Steppes near 72.6,68.8; click it to summon Executor Asharell and loot his Ash. Buy Hallowed Brazier from an Argent Dawn quartermaster (Honored; 120g at Honored; base price about 133g 33s 33c). No Twilight Cultist set is needed.
+  complete 8961 "Three Kings of Flame" @72.5,69.7 map 1428 live -- Loot Incendicite from Lord Incendius (BRD) and Ember from Pyroguard Emberseer (UBRS). Bring a group to the Forgotten Brazier inside the cave in Burning Steppes near 72.6,68.8; click it to summon Executor Asharell and loot his Ash. Buy Hallowed Brazier from an Argent Dawn quartermaster (Honored; 120g at Honored; base price about 133g 33s 33c). No Twilight Cultist set is needed. For the outdoor summon, one group member activates the brazier; bring a healer. The previous Silithus summon is not part of Forever. Check reputation and vendor price before the trip.
   turnin 8961 "Three Kings of Flame" npc 16033 @32.3,25.8 map 1428 live
 
 step S4 - 20. Components of Importance - accept
+  when turnedin 8961
   zone map 1428
-  tip Accept the version Bodley actually offers. The variants may differ between players; do not try to accept all four.
+  tip Accept the version Bodley actually offers. The variants may differ between players; do not try to accept all four. Only one of these four quests is available. Take the one offered, then advance to its objective step; do not search for the other versions.
   accept 8962 "Components of Importance" npc 16033 @32.3,25.8 map 1428 live either -- Accept: Components of Importance - Druidical Remains
   accept 8963 "Components of Importance" npc 16033 @32.3,25.8 map 1428 live either -- Accept: Components of Importance - Starbreeze Village Relic
   accept 8964 "Components of Importance" npc 16033 @32.3,25.8 map 1428 live either -- Accept: Components of Importance - Brilliant Sword of Zealotry
   accept 8965 "Components of Importance" npc 16033 @32.3,25.8 map 1428 live either -- Accept: Components of Importance - Soul Ashes of the Banished
 
 step S4 - 20. Components of Importance - objectives
+  label chain-21
   zone map 1424
-  tip Follow only the objective matching the quest in your log. Use the Ghost Revealer when returning to Bodley.
+  tip Follow only the objective matching the quest in your log. Use the Ghost Revealer when returning to Bodley. The targets are elite; pull one at a time and take a partner if needed. Do not farm the other component variants.
   collect 22226 "Druidical Remains" quest 8962.1 x1 @49.3,80.1 map 1451 live -- Kill Hive'Regal silithid in southeastern Silithus; loot Druidical Remains.
   turnin 8962 "Components of Importance" npc 16033 @32.3,25.8 map 1428 live -- Return to Bodley - Druidical Remains
   collect 22227 "Starbreeze Village Relic" quest 8963.1 x1 @65.7,69.3 map 1452 live -- Kill Frostmaul Giants/Preservers in Frostwhisper Gorge, southern Winterspring; loot the relic.
@@ -343,43 +370,48 @@ step S4 - 20. Components of Importance - objectives
   turnin 8965 "Components of Importance" npc 16033 @32.3,25.8 map 1428 live -- Return to Bodley - Soul Ashes of the Banished
 
 step S4 - 21. The Left Piece of Lord Valthalak's Amulet - accept
+  when done chain-21
   zone map 1428
-  tip Accept the version Bodley actually offers. The variants may differ between players; do not try to accept all four.
+  tip Accept the version Bodley actually offers. The variants may differ between players; do not try to accept all four. Your assigned dungeon and boss are determined by the actual quest, not your class. Take the offered quest only.
   accept 8966 "The Left Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live either -- Accept: The Left Piece of Lord Valthalak's Amulet - Mor Grayhoof - LBRS
   accept 8967 "The Left Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live either -- Accept: The Left Piece of Lord Valthalak's Amulet - Isalien - Dire Maul East
   accept 8968 "The Left Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live either -- Accept: The Left Piece of Lord Valthalak's Amulet - Jarien and Sothos - Stratholme Living
   accept 8969 "The Left Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live either -- Accept: The Left Piece of Lord Valthalak's Amulet - Kormok - Scholomance
 
 step S4 - 21. The Left Piece of Lord Valthalak's Amulet - objectives
+  label chain-23
   zone map 1428
-  tip Follow only the objective matching the quest in your log. Use the Ghost Revealer when returning to Bodley.
-  complete 8966 "The Left Piece of Lord Valthalak's Amulet" @33,25.2 map 1428 live -- Clear War Master Voone's room in Lower Blackrock Spire; use Brazier of Beckoning, defeat Mor Grayhoof and loot the amulet piece.
+  tip Follow only the objective matching the quest in your log. Use the Ghost Revealer when returning to Bodley. Even if you already have an amulet piece, you must defeat the boss named in your quest log. Clear its room before using the summoning brazier; recover and buff first.
+  complete 8966 "The Left Piece of Lord Valthalak's Amulet" @33,25.2 map 1428 live -- Clear War Master Voone's room in Lower Blackrock Spire; use Brazier of Beckoning, defeat Mor Grayhoof and loot the amulet piece. Interrupt his heals, stay away from lightning effects and be prepared for form changes.
   turnin 8966 "The Left Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live -- Return to Bodley - Mor Grayhoof - LBRS
-  complete 8967 "The Left Piece of Lord Valthalak's Amulet" @58.9,41.5 map 1444 live -- Clear Alzzin the Wildshaper's room in Dire Maul East; summon Isalien with the brazier, defeat her and loot the amulet piece.
+  complete 8967 "The Left Piece of Lord Valthalak's Amulet" @58.9,41.5 map 1444 live -- Clear Alzzin the Wildshaper's room in Dire Maul East; summon Isalien with the brazier, defeat her and loot the amulet piece. Be ready for her summoned companion and frequent heals; assign interrupts when possible.
   turnin 8967 "The Left Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live -- Return to Bodley - Isalien - Dire Maul East
-  complete 8968 "The Left Piece of Lord Valthalak's Amulet" @30.9,15.2 map 1423 live -- Clear Balnazzar's room, use the brazier to summon Jarien and Sothos, kill both and loot the amulet piece.
+  complete 8968 "The Left Piece of Lord Valthalak's Amulet" @30.9,15.2 map 1423 live -- Clear Balnazzar's room, use the brazier to summon Jarien and Sothos, kill both and loot the amulet piece. Older player advice favors controlling the shielded enemy's fear and killing him first while facing the other away from the party. Agree on chest loot before opening it.
   turnin 8968 "The Left Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live -- Return to Bodley - Jarien and Sothos - Stratholme Living
-  complete 8969 "The Left Piece of Lord Valthalak's Amulet" @69.8,76.0 map 1422 live -- Clear Ras Frostwhisper's room, summon Kormok with the brazier, kill him and loot the amulet piece.
+  complete 8969 "The Left Piece of Lord Valthalak's Amulet" @69.8,76.0 map 1422 live -- Clear Ras Frostwhisper's room, summon Kormok with the brazier, kill him and loot the amulet piece. Control the summoned adds and prioritize boss damage; dispel his protective shield if possible.
   turnin 8969 "The Left Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live -- Return to Bodley - Kormok - Scholomance
 
 step S4 - 22. I See Alcaz Island In Your Future...
+  when done chain-23
   zone map 1445
-  tip Travel to Alcaz Island northeast of Theramore in Dustwallow Marsh. Bring a small group to kill elite Strashaz naga and gather 20 Bloodkelp.
+  tip Travel to Alcaz Island northeast of Theramore in Dustwallow Marsh. Bring a small group to kill elite Strashaz naga and gather 20 Bloodkelp. Check baskets near huts and towers as well as naga drops. Watch for respawns and avoid pulling multiple elites. Stealth classes may be able to collect some baskets without combat.
   accept 8970 "I See Alcaz Island In Your Future..." npc 16033 @32.3,25.8 map 1428 live
-  collect 22094 "Bloodkelp" quest 8970.1 x20 @75.1,15 map 1445 live group 3 -- Gather from baskets and Strashaz naga; bring help for elites.
+  collect 22094 "Bloodkelp" quest 8970.1 x20 @75.1,15 map 1445 live -- Gather from baskets and Strashaz naga; bring help for elites.
   turnin 8970 "I See Alcaz Island In Your Future..." npc 16033 @32.3,25.8 map 1428 live
 
 step S4 - 23. More Components of Importance - accept
+  when turnedin 8970
   zone map 1428
-  tip Accept the version Bodley actually offers. The variants may differ between players; do not try to accept all four.
+  tip Accept the version Bodley actually offers. The variants may differ between players; do not try to accept all four. The second component assignment can differ from the first. Read the actual quest and accept only the version offered.
   accept 8985 "More Components of Importance" npc 16033 @32.3,25.8 map 1428 live either -- Accept: More Components of Importance - Starbreeze Village Relic
   accept 8986 "More Components of Importance" npc 16033 @32.3,25.8 map 1428 live either -- Accept: More Components of Importance - Druidical Remains
   accept 8987 "More Components of Importance" npc 16033 @32.3,25.8 map 1428 live either -- Accept: More Components of Importance - Brilliant Sword of Zealotry
   accept 8988 "More Components of Importance" npc 16033 @32.3,25.8 map 1428 live either -- Accept: More Components of Importance - Soul Ashes of the Banished
 
 step S4 - 23. More Components of Importance - objectives
+  label chain-26
   zone map 1428
-  tip Follow only the objective matching the quest in your log. Use the Ghost Revealer when returning to Bodley.
+  tip Follow only the objective matching the quest in your log. Use the Ghost Revealer when returning to Bodley. As before, fight only the enemies for the component requested in the quest log. Return with the revealer.
   collect 22227 "Starbreeze Village Relic" quest 8985.1 x1 @65.7,69.3 map 1452 live -- Kill Frostmaul Giants/Preservers in Frostwhisper Gorge, southern Winterspring; loot the relic.
   turnin 8985 "More Components of Importance" npc 16033 @32.3,25.8 map 1428 live -- Return to Bodley - Starbreeze Village Relic
   collect 22226 "Druidical Remains" quest 8986.1 x1 @49.3,80.1 map 1451 live -- Kill Hive'Regal silithid in southeastern Silithus; loot Druidical Remains.
@@ -390,57 +422,65 @@ step S4 - 23. More Components of Importance - objectives
   turnin 8988 "More Components of Importance" npc 16033 @32.3,25.8 map 1428 live -- Return to Bodley - Soul Ashes of the Banished
 
 step S4 - 24. The Right Piece of Lord Valthalak's Amulet - accept
+  when done chain-26
   zone map 1428
-  tip Accept the version Bodley actually offers. The variants may differ between players; do not try to accept all four.
+  tip Accept the version Bodley actually offers. The variants may differ between players; do not try to accept all four. Do not assume the right-piece boss is the same as the left-piece boss. Accept the quest offered here and use its specified dungeon.
   accept 8989 "The Right Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live either -- Accept: The Right Piece of Lord Valthalak's Amulet - Mor Grayhoof - LBRS
   accept 8990 "The Right Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live either -- Accept: The Right Piece of Lord Valthalak's Amulet - Isalien - Dire Maul East
   accept 8991 "The Right Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live either -- Accept: The Right Piece of Lord Valthalak's Amulet - Jarien and Sothos - Stratholme Living
   accept 8992 "The Right Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live either -- Accept: The Right Piece of Lord Valthalak's Amulet - Kormok - Scholomance
 
 step S4 - 24. The Right Piece of Lord Valthalak's Amulet - objectives
+  label chain-28
   zone map 1422
-  tip Follow only the objective matching the quest in your log. Use the Ghost Revealer when returning to Bodley.
-  complete 8989 "The Right Piece of Lord Valthalak's Amulet" @33,25.2 map 1428 live -- Clear War Master Voone's room in Lower Blackrock Spire; use Brazier of Beckoning, defeat Mor Grayhoof and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley.
+  tip Follow only the objective matching the quest in your log. Use the Ghost Revealer when returning to Bodley. Defeat the assigned boss, collect the piece and assemble the amulet as the quest requests. Keep the summoning item until the hand-in.
+  complete 8989 "The Right Piece of Lord Valthalak's Amulet" @33,25.2 map 1428 live -- Clear War Master Voone's room in Lower Blackrock Spire; use Brazier of Beckoning, defeat Mor Grayhoof and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley. Interrupt his heals, stay away from lightning effects and be prepared for form changes.
   turnin 8989 "The Right Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live -- Return to Bodley - Mor Grayhoof - LBRS
-  complete 8990 "The Right Piece of Lord Valthalak's Amulet" @58.9,41.5 map 1444 live -- Clear Alzzin the Wildshaper's room in Dire Maul East; summon Isalien with the brazier, defeat her and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley.
+  complete 8990 "The Right Piece of Lord Valthalak's Amulet" @58.9,41.5 map 1444 live -- Clear Alzzin the Wildshaper's room in Dire Maul East; summon Isalien with the brazier, defeat her and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley. Be ready for her summoned companion and frequent heals; assign interrupts when possible.
   turnin 8990 "The Right Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live -- Return to Bodley - Isalien - Dire Maul East
-  complete 8991 "The Right Piece of Lord Valthalak's Amulet" @30.9,15.2 map 1423 live -- Clear Balnazzar's room, use the brazier to summon Jarien and Sothos, kill both and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley.
+  complete 8991 "The Right Piece of Lord Valthalak's Amulet" @30.9,15.2 map 1423 live -- Clear Balnazzar's room, use the brazier to summon Jarien and Sothos, kill both and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley. Older player advice favors controlling the shielded enemy's fear and killing him first while facing the other away from the party. Agree on chest loot before opening it.
   turnin 8991 "The Right Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live -- Return to Bodley - Jarien and Sothos - Stratholme Living
-  complete 8992 "The Right Piece of Lord Valthalak's Amulet" @69.8,76.0 map 1422 live -- Clear Ras Frostwhisper's room, summon Kormok with the brazier, kill him and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley.
+  complete 8992 "The Right Piece of Lord Valthalak's Amulet" @69.8,76.0 map 1422 live -- Clear Ras Frostwhisper's room, summon Kormok with the brazier, kill him and loot the amulet piece. Combine the amulet pieces as instructed by the quest before returning to Bodley. Control the summoned adds and prioritize boss damage; dispel his protective shield if possible.
   turnin 8992 "The Right Piece of Lord Valthalak's Amulet" npc 16033 @32.3,25.8 map 1428 live -- Return to Bodley - Kormok - Scholomance
 
 step S4 - 25. Final Preparations
+  when done chain-28
   zone map 1428
-  tip Gather 40 Blackrock Bracers from Blackrock orcs in LBRS or UBRS and 1 Flask of Supreme Power (AH or Alchemy). Bring both to Bodley.
+  tip Gather 40 Blackrock Bracers from Blackrock orcs in LBRS or UBRS and 1 Flask of Supreme Power (AH or Alchemy). Bring both to Bodley. Prefer UBRS orc packs, including the early rooms. Recent player reports favor that route; bracer drops may compete between players, so agree on loot. Bring the flask before returning.
   accept 8994 "Final Preparations" npc 16033 @32.3,25.8 map 1428 live
   collect 22138 "Blackrock Bracer" quest 8994.1 x40 @33,25.2 map 1428 live -- Farm orcs inside LBRS/UBRS; the pin is the entrance.
-  complete 8994 "Final Preparations" @33,25.2 map 1428 live -- Gather 40 Blackrock Bracers from Blackrock orcs in LBRS or UBRS and 1 Flask of Supreme Power (AH or Alchemy). Bring both to Bodley.
+  complete 8994 "Final Preparations" @33,25.2 map 1428 live -- Gather 40 Blackrock Bracers from Blackrock orcs in LBRS or UBRS and 1 Flask of Supreme Power (AH or Alchemy). Bring both to Bodley. Prefer UBRS orc packs, including the early rooms. Recent player reports favor that route; bracer drops may compete between players, so agree on loot. Bring the flask before returning.
   turnin 8994 "Final Preparations" npc 16033 @32.3,25.8 map 1428 live
 
 step S4 - 26. Mea Culpa, Lord Valthalak
+  when turnedin 8994
   zone map 1428
-  tip Form an UBRS group (10-player dungeon); arrange Seal of Ascension access before entering. Clear The Beast's room and use the Brazier of Beckoning to summon Lord Valthalak. Spread from other players and prioritize Spectral Assassins; healers should prepare for group damage. After victory use Lord Valthalak's Amulet on the corpse, then speak to his spirit.
+  tip Form an UBRS group (10-player dungeon); arrange Seal of Ascension access before entering. Clear The Beast's room and use the Brazier of Beckoning to summon Lord Valthalak. Spread from other players and prioritize Spectral Assassins; healers should prepare for group damage. After victory use Lord Valthalak's Amulet on the corpse, then speak to his spirit. Assign damage dealers to free or protect players attacked by the spirits. Keep the group spread out, save healing resources for the final burst of damage and use defensive cooldowns as needed. Older encounter reports may differ in Forever.
   accept 8995 "Mea Culpa, Lord Valthalak" npc 16033 @32.3,25.8 map 1428 live
-  complete 8995 "Mea Culpa, Lord Valthalak" @33,25.2 map 1428 live group 10 -- Form an UBRS group (10-player dungeon); arrange Seal of Ascension access before entering. Clear The Beast's room and use the Brazier of Beckoning to summon Lord Valthalak. Spread from other players and prioritize Spectral Assassins; healers should prepare for group damage. After victory use Lord Valthalak's Amulet on the corpse, then speak to his spirit.
+  complete 8995 "Mea Culpa, Lord Valthalak" @33,25.2 map 1428 live -- Form an UBRS group (10-player dungeon); arrange Seal of Ascension access before entering. Clear The Beast's room and use the Brazier of Beckoning to summon Lord Valthalak. Spread from other players and prioritize Spectral Assassins; healers should prepare for group damage. After victory use Lord Valthalak's Amulet on the corpse, then speak to his spirit. Assign damage dealers to free or protect players attacked by the spirits. Keep the group spread out, save healing resources for the final burst of damage and use defensive cooldowns as needed. Older encounter reports may differ in Forever.
   turnin 8995 "Mea Culpa, Lord Valthalak" npc 16073
 
 step S4 - 27. Return to Bodley
+  when turnedin 8995
   zone map 1428
-  tip Accept from Valthalak's spirit before leaving UBRS. Report to Bodley using the Ghost Revealer; receive the permanent Brazier of Invocation.
+  tip Accept from Valthalak's spirit before leaving UBRS. Report to Bodley using the Ghost Revealer; receive the permanent Brazier of Invocation. Do not leave the instance before talking to the spirit. The permanent reward allows future summons, including bosses not assigned to you during this chain.
   accept 8996 "Return to Bodley" npc 16073
   turnin 8996 "Return to Bodley" npc 16033 @32.3,25.8 map 1428 live
 
 step S4 - 28. Back to the Beginning
+  when turnedin 8996
+  label chain-32
   zone map 1454
-  tip Return to Deliana in Ironforge (Alliance) or Mokvar in Orgrimmar (Horde).
+  tip Return to Deliana in Ironforge (Alliance) or Mokvar in Orgrimmar (Horde). This is the final delivery to your faction's NPC. Do not look for the armor exchange until this quest has been handed in.
   accept 8997 "Back to the Beginning" npc 16033 @32.3,25.8 map 1428 live only Alliance
   turnin 8997 "Back to the Beginning" npc 16013 @43.5,52.6 map 1455 live only Alliance
   accept 8998 "Back to the Beginning" npc 16033 @32.3,25.8 map 1428 live only Horde
   turnin 8998 "Back to the Beginning" npc 16012 @35.0,38.3 map 1454 live only Horde
 
 step S4 - 29. Saving the Best for Last
+  when done chain-32
   zone map 1455
-  tip Exchange your class's Tier 0 helm and chest. Bank duplicate pieces first. Open any reward package and check the Lord Valthalak Laid to Rest Legacy challenge.
+  tip Exchange your class's Tier 0 helm and chest. Bank duplicate pieces first. Open any reward package and check the Lord Valthalak Laid to Rest Legacy challenge. After the final exchange, check the legacy reward and the vendor for additional specialization pieces; verify the vendor's current requirements and prices.
   accept 84195 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid
   complete 84195 "Saving the Best for Last" only Alliance,Druid -- Bring Wildheart Cowl and Wildheart Vest. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
   turnin 84195 "Saving the Best for Last" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid -- Bring Wildheart Cowl and Wildheart Vest. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Helm: Darkmaster Gandling (Scholomance); chest: General Drakkisath (UBRS).
