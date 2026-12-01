@@ -11,7 +11,7 @@ on:
     tags: ['v*']
     branches: [main]
     paths:
-      - '.github/release-requests/v1.0.3.md'
+      - '.github/release-requests/v1.0.4.md'
 
 permissions:
   contents: read
@@ -52,8 +52,8 @@ jobs:
             git fetch --no-tags --depth=1 origin "+refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"
             git for-each-ref --format='%(if:equals=tag)%(objecttype)%(then)%(contents:subject)%0a%0a%(contents:body)%(end)' "refs/tags/$GITHUB_REF_NAME" | head -c 5000 > "$RUNNER_TEMP/notes.txt"
           else
-            [[ "$GITHUB_REF_NAME" == "main" && "$version" == "1.0.3" ]]
-            cp .github/release-requests/v1.0.3.md "$RUNNER_TEMP/notes.txt"
+            [[ "$GITHUB_REF_NAME" == "main" && "$version" == "1.0.4" ]]
+            cp .github/release-requests/v1.0.4.md "$RUNNER_TEMP/notes.txt"
           fi
           echo "RELEASE_VERSION=$version" >> "$GITHUB_ENV"
 
@@ -113,6 +113,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          [[ "$GITHUB_REF_NAME" == "main" && "$(jq -er .version pack.json)" == "1.0.3" ]]
-          gh release create v1.0.3 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
-            --title "Tier 0.5 — v1.0.3" --notes-file .github/release-requests/v1.0.3.md
+          [[ "$GITHUB_REF_NAME" == "main" && "$(jq -er .version pack.json)" == "1.0.4" ]]
+          gh release create v1.0.4 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Tier 0.5 — v1.0.4" --notes-file .github/release-requests/v1.0.4.md
