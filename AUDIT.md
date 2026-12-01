@@ -31,3 +31,7 @@ Stand at the correct location, type /polestar where, and send the output plus qu
 - https://questing.wiki/wow-forever/npcs/16073/
 - https://www.foreverdb.app/en/forever/quests/8961/three-kings-of-flame
 - https://polestar.guide/docs/authors/guide-format
+
+## Follow-up player report — 2026-12-01
+
+The v1.0.4 imported guide still routes The Challenge turn-in east of Anthion's quest marker. Revert the 31.0,12.8 waypoint to 26.1,11.3 **live**, consistent with multiple Forever NPC/quest records and the screenshot. Confirm in game before marking this fixed. No unrelated waypoint edits in this patch.

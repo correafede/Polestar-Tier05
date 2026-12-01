@@ -1,3 +1,11 @@
+# v1.0.5 — Anthion live waypoint correction
+
+- Player screenshot of The Challenge turn-in shows the 31.0,12.8 destination east of the actual quest marker. Restore 26.1,11.3 in the live Forever map frame for all 27 Anthion-related goals, consistent with multiple Forever databases and the screenshot's approximate map geometry.
+- Preserve quest IDs, class/faction filters, all 33 steps, 353 goals and Spanish text. Internal guide revision 8.
+- Exact in-game NPC position and corrected routing remain to be tested; no other coordinates changed.
+
+References: https://questing.wiki/wow-forever/quests/9015/ ; https://azeroth.wiki/forever/map/eastern-plaguelands/anthion-harmon ; https://bindonforever.com/npc/16016
+
 # v1.0.4 — Route audit and Forever map coordinate corrections
 
 - Correct 26 Anthion Harmon waypoints in Eastern Plaguelands (26.1, 11.3) from Era to live map coordinates, following player feedback and Forever quest data.

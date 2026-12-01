@@ -5,7 +5,7 @@ zone map 1455
 category Dungeons
 folder Dungeon Sets
 author JazzInMyPants
-version 7
+version 8
 coords live
 keywords Tier 0.5, T0.5, Dungeon Set 2, Valthalak, Wildheart, Feralheart, Beaststalker, Beastmaster, Magister, Sorcerer, Lightforge, Soulforge, Devout, Virtuous, Shadowcraft, Darkmantle, Elements, Five Thunders, Dreadmist, Deathmist, Valor, Heroism
 why Complete all four Dungeon Set 2 exchanges for your class and faction; choose the rewards for your specialization.
@@ -194,14 +194,14 @@ step S3 - 09. In Search of Anthion
   zone map 1423
   tip At the main (Living) Stratholme entrance in Eastern Plaguelands, use the Extra-Dimensional Ghost Revealer to see Anthion.
   accept 8929 "In Search of Anthion" npc 16013 @43.5,52.6 map 1455 live only Alliance
-  turnin 8929 "In Search of Anthion" npc 16016 @31.0,12.8 map 1423 live only Alliance
+  turnin 8929 "In Search of Anthion" npc 16016 @26.1,11.3 map 1423 live only Alliance
   accept 8930 "In Search of Anthion" npc 16012 @35.0,38.3 map 1454 live only Horde
-  turnin 8930 "In Search of Anthion" npc 16016 @31.0,12.8 map 1423 live only Horde
+  turnin 8930 "In Search of Anthion" npc 16016 @26.1,11.3 map 1423 live only Horde
 
 step S3 - 10. Dead Man's Plea
   zone map 1423
   tip Form a 5-player group and enter Stratholme Undead via the service entrance. The 45-minute event starts at the second service gate, not when accepting the quest. Arrange Key to the City access before entering. Defeat Baron Rivendare in time to rescue Ysida; speak to her before leaving.
-  accept 8945 "Dead Man's Plea" npc 16016 @31.0,12.8 map 1423 live
+  accept 8945 "Dead Man's Plea" npc 16016 @26.1,11.3 map 1423 live
   complete 8945 "Dead Man's Plea" @48.3,21.8 map 1423 live group 5 -- Form a 5-player group and enter Stratholme Undead via the service entrance. The 45-minute event starts at the second service gate, not when accepting the quest. Arrange Key to the City access before entering. Defeat Baron Rivendare in time to rescue Ysida; speak to her before leaving.
   turnin 8945 "Dead Man's Plea" npc 16031
 
@@ -209,19 +209,19 @@ step S3 - 11. Proof of Life
   zone map 1423
   tip Accept from rescued Ysida and return to Anthion outside the main entrance. Use the Ghost Revealer.
   accept 8946 "Proof of Life" npc 16031
-  turnin 8946 "Proof of Life" npc 16016 @31.0,12.8 map 1423 live
+  turnin 8946 "Proof of Life" npc 16016 @26.1,11.3 map 1423 live
 
 step S3 - 12. Anthion's Strange Request
   zone map 1423
   tip Buy or craft 3 Dark Iron Bars, 20 Enchanted Leather, 3 Mooncloth and 4 Cured Rugged Hides. Bring them to Anthion.
-  accept 8947 "Anthion's Strange Request" npc 16016 @31.0,12.8 map 1423 live
-  complete 8947 "Anthion's Strange Request" @31.0,12.8 map 1423 live -- Buy or craft 3 Dark Iron Bars, 20 Enchanted Leather, 3 Mooncloth and 4 Cured Rugged Hides. Bring them to Anthion.
-  turnin 8947 "Anthion's Strange Request" npc 16016 @31.0,12.8 map 1423 live
+  accept 8947 "Anthion's Strange Request" npc 16016 @26.1,11.3 map 1423 live
+  complete 8947 "Anthion's Strange Request" @26.1,11.3 map 1423 live -- Buy or craft 3 Dark Iron Bars, 20 Enchanted Leather, 3 Mooncloth and 4 Cured Rugged Hides. Bring them to Anthion.
+  turnin 8947 "Anthion's Strange Request" npc 16016 @26.1,11.3 map 1423 live
 
 step S3 - 13. Anthion's Old Friend
   zone map 1444
   tip Go to the Dire Maul library (Athenaeum) in Feralas, accessible through North or West. Arrange Crescent Key access and bring 4 Dark Runes and 8 Large Brilliant Shards before traveling; find Falrin Treeshaper.
-  accept 8948 "Anthion's Old Friend" npc 16016 @31.0,12.8 map 1423 live
+  accept 8948 "Anthion's Old Friend" npc 16016 @26.1,11.3 map 1423 live
   turnin 8948 "Anthion's Old Friend" npc 16032
 
 step S3 - 14. Falrin's Vendetta
@@ -244,63 +244,63 @@ step S3 - 16. The Challenge
   tip Take the Banner of Provocation into Blackrock Depths with a 5-player group. Place the banner in the Ring of Law before High Justice Grimstone appears; do not trigger the normal arena event. Kill Theldren and his team; loot the Top Piece of Lord Valthalak's Amulet. Return to Anthion.
   accept 9015 "The Challenge" npc 16032
   complete 9015 "The Challenge" @29.4,38.3 map 1428 live group 5 -- Take the Banner of Provocation into Blackrock Depths with a 5-player group. Place the banner in the Ring of Law before High Justice Grimstone appears; do not trigger the normal arena event. Kill Theldren and his team; loot the Top Piece of Lord Valthalak's Amulet. Return to Anthion.
-  turnin 9015 "The Challenge" npc 16016 @31.0,12.8 map 1423 live
+  turnin 9015 "The Challenge" npc 16016 @26.1,11.3 map 1423 live
 
 step S3 - 17. Anthion's Parting Words
   zone map 1423
   tip Exchange your class's Tier 0 boots, legs and shoulders; bank duplicate pieces first and open any reward package.
-  accept 84179 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Alliance,Druid
+  accept 84179 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Alliance,Druid
   complete 84179 "Anthion's Parting Words" only Alliance,Druid -- Bring Wildheart Boots, Wildheart Kilt and Wildheart Spaulders. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84179 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Druid -- Bring Wildheart Boots, Wildheart Kilt and Wildheart Spaulders. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84180 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Alliance,Hunter
+  accept 84180 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Alliance,Hunter
   complete 84180 "Anthion's Parting Words" only Alliance,Hunter -- Bring Beaststalker's Boots, Beaststalker's Pants and Beaststalker's Mantle. Upgrade to Beastmaster. Reward selection: choose your Hunter reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84180 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Hunter -- Bring Beaststalker's Boots, Beaststalker's Pants and Beaststalker's Mantle. Upgrade to Beastmaster. Reward selection: choose your Hunter reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84181 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Alliance,Mage
+  accept 84181 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Alliance,Mage
   complete 84181 "Anthion's Parting Words" only Alliance,Mage -- Bring Magister's Boots, Magister's Leggings and Magister's Mantle. Upgrade to Sorcerer. Reward selection: choose your Mage reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84181 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Mage -- Bring Magister's Boots, Magister's Leggings and Magister's Mantle. Upgrade to Sorcerer. Reward selection: choose your Mage reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84182 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Alliance,Paladin
+  accept 84182 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Alliance,Paladin
   complete 84182 "Anthion's Parting Words" only Alliance,Paladin -- Bring Lightforge Boots, Lightforge Legplates and Lightforge Spaulders. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84182 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Paladin -- Bring Lightforge Boots, Lightforge Legplates and Lightforge Spaulders. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84183 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Alliance,Priest
+  accept 84183 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Alliance,Priest
   complete 84183 "Anthion's Parting Words" only Alliance,Priest -- Bring Devout Sandals, Devout Skirt and Devout Mantle. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84183 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Priest -- Bring Devout Sandals, Devout Skirt and Devout Mantle. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84184 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Alliance,Rogue
+  accept 84184 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Alliance,Rogue
   complete 84184 "Anthion's Parting Words" only Alliance,Rogue -- Bring Shadowcraft Boots, Shadowcraft Pants and Shadowcraft Spaulders. Upgrade to Darkmantle. Reward selection: choose your Rogue reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84184 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Rogue -- Bring Shadowcraft Boots, Shadowcraft Pants and Shadowcraft Spaulders. Upgrade to Darkmantle. Reward selection: choose your Rogue reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84185 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Alliance,Warlock
+  accept 84185 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Alliance,Warlock
   complete 84185 "Anthion's Parting Words" only Alliance,Warlock -- Bring Dreadmist Sandals, Dreadmist Leggings and Dreadmist Mantle. Upgrade to Deathmist. Reward selection: choose your Warlock reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84185 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warlock -- Bring Dreadmist Sandals, Dreadmist Leggings and Dreadmist Mantle. Upgrade to Deathmist. Reward selection: choose your Warlock reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84186 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Alliance,Warrior
+  accept 84186 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Alliance,Warrior
   complete 84186 "Anthion's Parting Words" only Alliance,Warrior -- Bring Boots of Valor, Legplates of Valor and Spaulders of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84186 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Warrior -- Bring Boots of Valor, Legplates of Valor and Spaulders of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84187 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Horde,Druid
+  accept 84187 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Horde,Druid
   complete 84187 "Anthion's Parting Words" only Horde,Druid -- Bring Wildheart Boots, Wildheart Kilt and Wildheart Spaulders. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84187 "Anthion's Parting Words" npc 16012 @35.0,38.3 map 1454 live only Horde,Druid -- Bring Wildheart Boots, Wildheart Kilt and Wildheart Spaulders. Upgrade to Feralheart. Reward selection: Mender's (Restoration), Astral (Balance), Feline (Feral DPS), Guardian's (Feral tank). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84188 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Horde,Hunter
+  accept 84188 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Horde,Hunter
   complete 84188 "Anthion's Parting Words" only Horde,Hunter -- Bring Beaststalker's Boots, Beaststalker's Pants and Beaststalker's Mantle. Upgrade to Beastmaster. Reward selection: choose your Hunter reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84188 "Anthion's Parting Words" npc 16012 @35.0,38.3 map 1454 live only Horde,Hunter -- Bring Beaststalker's Boots, Beaststalker's Pants and Beaststalker's Mantle. Upgrade to Beastmaster. Reward selection: choose your Hunter reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84189 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Horde,Mage
+  accept 84189 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Horde,Mage
   complete 84189 "Anthion's Parting Words" only Horde,Mage -- Bring Magister's Boots, Magister's Leggings and Magister's Mantle. Upgrade to Sorcerer. Reward selection: choose your Mage reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84189 "Anthion's Parting Words" npc 16012 @35.0,38.3 map 1454 live only Horde,Mage -- Bring Magister's Boots, Magister's Leggings and Magister's Mantle. Upgrade to Sorcerer. Reward selection: choose your Mage reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84190 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Horde,Priest
+  accept 84190 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Horde,Priest
   complete 84190 "Anthion's Parting Words" only Horde,Priest -- Bring Devout Sandals, Devout Skirt and Devout Mantle. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84190 "Anthion's Parting Words" npc 16012 @35.0,38.3 map 1454 live only Horde,Priest -- Bring Devout Sandals, Devout Skirt and Devout Mantle. Upgrade to Virtuous. Reward selection: Dawn (healing), Twilight (Shadow). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84191 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Horde,Rogue
+  accept 84191 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Horde,Rogue
   complete 84191 "Anthion's Parting Words" only Horde,Rogue -- Bring Shadowcraft Boots, Shadowcraft Pants and Shadowcraft Spaulders. Upgrade to Darkmantle. Reward selection: choose your Rogue reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84191 "Anthion's Parting Words" npc 16012 @35.0,38.3 map 1454 live only Horde,Rogue -- Bring Shadowcraft Boots, Shadowcraft Pants and Shadowcraft Spaulders. Upgrade to Darkmantle. Reward selection: choose your Rogue reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84192 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Horde,Shaman
+  accept 84192 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Horde,Shaman
   complete 84192 "Anthion's Parting Words" only Horde,Shaman -- Bring Boots of Elements, Kilt of Elements and Pauldrons of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84192 "Anthion's Parting Words" npc 16012 @35.0,38.3 map 1454 live only Horde,Shaman -- Bring Boots of Elements, Kilt of Elements and Pauldrons of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84193 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Horde,Warlock
+  accept 84193 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Horde,Warlock
   complete 84193 "Anthion's Parting Words" only Horde,Warlock -- Bring Dreadmist Sandals, Dreadmist Leggings and Dreadmist Mantle. Upgrade to Deathmist. Reward selection: choose your Warlock reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84193 "Anthion's Parting Words" npc 16012 @35.0,38.3 map 1454 live only Horde,Warlock -- Bring Dreadmist Sandals, Dreadmist Leggings and Dreadmist Mantle. Upgrade to Deathmist. Reward selection: choose your Warlock reward. Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 84194 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Horde,Warrior
+  accept 84194 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Horde,Warrior
   complete 84194 "Anthion's Parting Words" only Horde,Warrior -- Bring Boots of Valor, Legplates of Valor and Spaulders of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 84194 "Anthion's Parting Words" npc 16012 @35.0,38.3 map 1454 live only Horde,Warrior -- Bring Boots of Valor, Legplates of Valor and Spaulders of Valor. Upgrade to Heroism. Reward selection: Immoveable (Protection), Unstoppable (DPS). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 97449 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Alliance,Shaman
+  accept 97449 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Alliance,Shaman
   complete 97449 "Anthion's Parting Words" only Alliance,Shaman -- Bring Boots of Elements, Kilt of Elements and Pauldrons of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 97449 "Anthion's Parting Words" npc 16013 @43.5,52.6 map 1455 live only Alliance,Shaman -- Bring Boots of Elements, Kilt of Elements and Pauldrons of Elements. Upgrade to The Five Thunders. Reward selection: Relief's (Restoration), Eruption's (Elemental), Impact's (Enhancement). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
-  accept 97413 "Anthion's Parting Words" npc 16016 @31.0,12.8 map 1423 live only Horde,Paladin
+  accept 97413 "Anthion's Parting Words" npc 16016 @26.1,11.3 map 1423 live only Horde,Paladin
   complete 97413 "Anthion's Parting Words" only Horde,Paladin -- Bring Lightforge Boots, Lightforge Legplates and Lightforge Spaulders. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
   turnin 97413 "Anthion's Parting Words" npc 16012 @35.0,38.3 map 1454 live only Horde,Paladin -- Bring Lightforge Boots, Lightforge Legplates and Lightforge Spaulders. Upgrade to Soulforge. Reward selection: Merciful (Holy), Radiant (Retribution), Divine Will (Protection). Open the reward package if one is offered. Legs: Baron Rivendare (Stratholme Undead).
 
